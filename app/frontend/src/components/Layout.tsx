@@ -277,7 +277,7 @@ function Footer() {
         <div className="lg:-ml-8">
           <h4 className="font-heading font-semibold text-white mb-4">Cities We Serve</h4>
           <ul className="inline-grid grid-cols-[max-content_max-content] gap-x-8 gap-y-2 text-sm">
-            {cities.map((c) => (
+            {cities.filter((city) => !hiddenCityDropdownNames.has(city.name)).map((c) => (
               <li key={c.slug}>
                 <Link to={`/${c.slug}`} className="hover:text-yellow-300 transition-colors cursor-pointer">{c.name}</Link>
               </li>
