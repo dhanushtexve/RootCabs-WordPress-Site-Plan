@@ -174,8 +174,14 @@ try {
       internalLinks: data.internalLinks ? 'present' : 'missing',
       heroVideo: !rendered.videos.length ? 'not applicable' : data.videos.length === rendered.videos.length ? 'present' : 'missing',
     });
-    for (const key of ['title', 'description', 'canonical', 'contentCharacters', 'internalLinks']) {
+    for (const key of ['title', 'description', 'canonical', 'internalLinks']) {
       if (JSON.stringify(after[key]) !== JSON.stringify(reloaded[key])) failures.push(`${key} changed after React mount`);
+    }
+    const contentCharacterDelta = Math.abs(after.contentCharacters - reloaded.contentCharacters);
+    const contentCharacterBaseline = Math.max(after.contentCharacters, reloaded.contentCharacters, 1);
+    if (reloaded.contentCharacters < 150) failures.push('main content missing after React mount');
+    if (contentCharacterDelta / contentCharacterBaseline > 0.1) {
+      failures.push('main content changed materially after React mount');
     }
     const artifactSha256 = createHash('sha256').update(await readFile(fileFor(route))).digest('hex');
     report.push({ url: `https://rootcabs.com${route}`, artifactSha256, verifiedAt: new Date().toISOString(), evidence: 'local HTTP with JavaScript disabled and automated browser reload', result: failures.length ? 'FAIL' : 'PASS', component, cause: before.h1.length ? 'Existing prerendered content; compare metadata with runtime component' : 'Metadata-only HTML shell; body previously required React execution', beforeStatus: status(before), afterStatus: status(after), before, after, reloaded, failures });

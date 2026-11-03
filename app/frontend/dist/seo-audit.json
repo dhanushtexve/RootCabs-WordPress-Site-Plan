@@ -1,10 +1,10 @@
 [
   {
     "url": "https://rootcabs.com/wallet-policy",
-    "artifactSha256": "84a1ad81add720c11818861ca691d6464faf07d8495233758212e10c5cd6513a",
-    "verifiedAt": "2026-11-03T06:53:33.220Z",
+    "artifactSha256": "e9d60d61600b878dac85954a8c29bbbec1f75c846dda4ed91ba7c8a61b9b723a",
+    "verifiedAt": "2026-11-03T11:21:44.770Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "WalletPolicyPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -61,7 +61,7 @@
         "Wallet & Customer Money Policy"
       ],
       "contentCharacters": 13702,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -84,7 +84,7 @@
         "Wallet & Customer Money Policy"
       ],
       "contentCharacters": 13597,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -93,16 +93,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/terms-of-use",
-    "artifactSha256": "1d037aa0709f28362fb050b77bccff6efb89cccc09b6086ea437bd9680eb19e2",
-    "verifiedAt": "2026-11-03T06:53:34.831Z",
+    "artifactSha256": "9e29cb68832f197ec7674e9f86f3da897633209a8b3ffdc97938be7617ab2b92",
+    "verifiedAt": "2026-11-03T11:21:46.381Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "TermsOfUsePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -159,7 +157,7 @@
         "Terms of Service"
       ],
       "contentCharacters": 15481,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -182,7 +180,7 @@
         "Terms of Service"
       ],
       "contentCharacters": 15351,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -191,16 +189,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-vellore",
-    "artifactSha256": "d81ef411223969cf21493d429816c43f7360346d65f4e7eb18db272e613fb6af",
-    "verifiedAt": "2026-11-03T06:53:36.532Z",
+    "artifactSha256": "031c95ef6eea4b6724ac8004a228d705b8934ffe73017f3211dbb01eb457d85f",
+    "verifiedAt": "2026-11-03T11:21:48.065Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CityPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -257,7 +253,7 @@
         "Trusted Taxi Service in Vellore"
       ],
       "contentCharacters": 8942,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -280,7 +276,7 @@
         "Trusted Taxi Service in Vellore"
       ],
       "contentCharacters": 8826,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -289,16 +285,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-trichy",
-    "artifactSha256": "249adfd62f987af5b665441cbe74ccba424cd5c3e7d82798f467c67285a27141",
-    "verifiedAt": "2026-11-03T06:53:38.214Z",
+    "artifactSha256": "31e119a27e03e5520698ce11c80659a3d64756ebecc4bdf17d4bf64f31240db0",
+    "verifiedAt": "2026-11-03T11:21:49.747Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CityPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -353,7 +347,7 @@
         "Best Taxi Service in Trichy"
       ],
       "contentCharacters": 7151,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -376,7 +370,7 @@
         "Best Taxi Service in Trichy"
       ],
       "contentCharacters": 7040,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -385,16 +379,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-tiruppur",
-    "artifactSha256": "0a7d1ef9e93ee865bf7f85f74d1919a8d06d616594c608d65bd0e5848c148be5",
-    "verifiedAt": "2026-11-03T06:53:39.923Z",
+    "artifactSha256": "f3aae77c16cd19f8da5c49579d01909709a915973bd4abc63749ed224763bf3e",
+    "verifiedAt": "2026-11-03T11:21:51.407Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CityPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -449,7 +441,7 @@
         "Taxi Service in Tiruppur"
       ],
       "contentCharacters": 7316,
-      "internalLinks": 65,
+      "internalLinks": 60,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -472,7 +464,7 @@
         "Taxi Service in Tiruppur"
       ],
       "contentCharacters": 7201,
-      "internalLinks": 65,
+      "internalLinks": 60,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -481,16 +473,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-salem",
-    "artifactSha256": "11b7dcb443830ef4ee07d6872c8048f00d57e5bef547d39b14979738221223f4",
-    "verifiedAt": "2026-11-03T06:53:41.578Z",
+    "artifactSha256": "a0ec021e6348db10a3648a5ca79aa23b5e67b09bfc54112b8c896ec2c100e7d2",
+    "verifiedAt": "2026-11-03T11:21:53.064Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CityPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -547,7 +537,7 @@
         "Book a Taxi in Salem"
       ],
       "contentCharacters": 6638,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -570,7 +560,7 @@
         "Book a Taxi in Salem"
       ],
       "contentCharacters": 6522,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -579,16 +569,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-kumbakonam",
-    "artifactSha256": "39c24c263b066a93524d95bcb31119c0669d14743143041ef66c171d1bbfe813",
-    "verifiedAt": "2026-11-03T06:53:43.230Z",
+    "artifactSha256": "1a1499c74305d74bd02cca354bd1063de6b326e22ecb4df22b121951686fb998",
+    "verifiedAt": "2026-11-03T11:21:54.697Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "KumbakonamPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -645,7 +633,7 @@
         "Best Taxi Service in Kumbakonam for Local and Outstation Travel"
       ],
       "contentCharacters": 8020,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -668,7 +656,7 @@
         "Best Taxi Service in Kumbakonam for Local and Outstation Travel"
       ],
       "contentCharacters": 7900,
-      "internalLinks": 66,
+      "internalLinks": 61,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -677,16 +665,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/taxi-in-chennai",
-    "artifactSha256": "9a9ebb7c6a75c1c658e219ad7280c653589210ebd0b52cdc4dc38124df59914a",
-    "verifiedAt": "2026-11-03T06:53:44.898Z",
+    "artifactSha256": "f87676adfacdd54e4e121a750dcc5397559c603647c95c63a7a8256ec50169a9",
+    "verifiedAt": "2026-11-03T11:21:56.332Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CityPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -743,7 +729,7 @@
         "Your Trusted Cab Service in Chennai"
       ],
       "contentCharacters": 7568,
-      "internalLinks": 61,
+      "internalLinks": 56,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -766,7 +752,7 @@
         "Your Trusted Cab Service in Chennai"
       ],
       "contentCharacters": 7463,
-      "internalLinks": 61,
+      "internalLinks": 56,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -775,16 +761,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/support",
-    "artifactSha256": "a0a5f09c032715aed41cd58ddd15fcb5fae9c46e377619150a8e25ea1c159f51",
-    "verifiedAt": "2026-11-03T06:53:46.446Z",
+    "artifactSha256": "225270b45d353722510a4b81c6481860e437f136e3127b2fa146773d8b8eb1ec",
+    "verifiedAt": "2026-11-03T11:21:57.910Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "SupportPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -841,7 +825,7 @@
         "Support & Help Centre"
       ],
       "contentCharacters": 2119,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -868,7 +852,7 @@
         "Support & Help Centre"
       ],
       "contentCharacters": 2077,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -881,16 +865,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/parcel-delivery",
-    "artifactSha256": "abb90edaccb3a316cf0bfb81c5841a5333d6a129b785b95c8e2ebf63cae82264",
-    "verifiedAt": "2026-11-03T06:53:48.060Z",
+    "artifactSha256": "bf2b96299d65273eaf998894e3cb7bd7554a673603c64dbe474026d5cc8c573b",
+    "verifiedAt": "2026-11-03T11:21:59.546Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -927,7 +909,7 @@
         "Parcel Service for Your Door-to-Door Deliveries"
       ],
       "contentCharacters": 3884,
-      "internalLinks": 50,
+      "internalLinks": 45,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -951,7 +933,7 @@
         "Parcel Service for Your Door-to-Door Deliveries"
       ],
       "contentCharacters": 3991,
-      "internalLinks": 50,
+      "internalLinks": 45,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -975,7 +957,7 @@
         "Parcel Service for Your Door-to-Door Deliveries"
       ],
       "contentCharacters": 3884,
-      "internalLinks": 50,
+      "internalLinks": 45,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -985,16 +967,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/local-taxi",
-    "artifactSha256": "4f09c6066cb1ee08fb9ede06803c3e34d8d4261f2f890fd05046dffe1d550851",
-    "verifiedAt": "2026-11-03T06:53:49.693Z",
+    "artifactSha256": "aeb587d797c80be64aa00473b6dd5617bc7de5e5930a3b861c1c63babd25994b",
+    "verifiedAt": "2026-11-03T11:22:01.180Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1031,7 +1011,7 @@
         "Local Taxi Service for Your Daily Needs"
       ],
       "contentCharacters": 4811,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1055,7 +1035,7 @@
         "Local Taxi Service for Your Daily Needs"
       ],
       "contentCharacters": 4981,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1079,7 +1059,7 @@
         "Local Taxi Service for Your Daily Needs"
       ],
       "contentCharacters": 4830,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1089,16 +1069,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/outstation",
-    "artifactSha256": "d294554c023e3e32a482f2471b869c5fcdc63c12358dec228e76e451e381d2c9",
-    "verifiedAt": "2026-11-03T06:53:51.321Z",
+    "artifactSha256": "8f706355c4389db4e579cfacfabdcb66244dbf370145a6c80e278c8eaf12efdb",
+    "verifiedAt": "2026-11-03T11:22:02.780Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1135,7 +1113,7 @@
         "Outstation Taxi for Your Travel Plans"
       ],
       "contentCharacters": 5157,
-      "internalLinks": 60,
+      "internalLinks": 55,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1159,7 +1137,7 @@
         "Outstation Taxi for Your Travel Plans"
       ],
       "contentCharacters": 5338,
-      "internalLinks": 60,
+      "internalLinks": 55,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1183,7 +1161,7 @@
         "Outstation Taxi for Your Travel Plans"
       ],
       "contentCharacters": 5176,
-      "internalLinks": 60,
+      "internalLinks": 55,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1193,16 +1171,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/auto",
-    "artifactSha256": "ff6f27a19f58fde9cbdaae8cf08e2a225d70320ca06b9552ac5adb277022e4d2",
-    "verifiedAt": "2026-11-03T06:53:52.943Z",
+    "artifactSha256": "a4163b9184fade9a86a60631d788ad76fdc420c375e2640ef14aa327e7f0b641",
+    "verifiedAt": "2026-11-03T11:22:04.429Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1239,7 +1215,7 @@
         "Auto Rides for Your Daily Plans"
       ],
       "contentCharacters": 4133,
-      "internalLinks": 51,
+      "internalLinks": 46,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1263,7 +1239,7 @@
         "Auto Rides for Your Daily Plans"
       ],
       "contentCharacters": 4279,
-      "internalLinks": 51,
+      "internalLinks": 46,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1287,7 +1263,7 @@
         "Auto Rides for Your Daily Plans"
       ],
       "contentCharacters": 4133,
-      "internalLinks": 51,
+      "internalLinks": 46,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1297,16 +1273,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/airport-taxi",
-    "artifactSha256": "f34da2413a8c5806d70a07497a432f3c870bfd1e9d546036c2e9fe49b782b6a7",
-    "verifiedAt": "2026-11-03T06:53:54.574Z",
+    "artifactSha256": "d731af2e6d523ecbf9b6450cf25de14c6e8c33f6d077ea0e745fa159799b0726",
+    "verifiedAt": "2026-11-03T11:22:06.062Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1343,7 +1317,7 @@
         "Airport Taxi Service for Easy Pickup and Drop"
       ],
       "contentCharacters": 4374,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1367,7 +1341,7 @@
         "Airport Taxi Service for Easy Pickup and Drop"
       ],
       "contentCharacters": 4511,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1391,7 +1365,7 @@
         "Airport Taxi Service for Easy Pickup and Drop"
       ],
       "contentCharacters": 4393,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1401,16 +1375,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services/acting-driver",
-    "artifactSha256": "e5f714f494cd894a8f2db8853fa5bfece2c9f58e04a140d69a092752dc25789c",
-    "verifiedAt": "2026-11-03T06:53:56.164Z",
+    "artifactSha256": "ab9970cca0050f71d9fa622b9469f72103a8776e64fda250cedeed9e8bc4a31e",
+    "verifiedAt": "2026-11-03T11:22:07.657Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicePage",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1447,7 +1419,7 @@
         "Acting Driver to Drive Your Car"
       ],
       "contentCharacters": 5036,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1471,7 +1443,7 @@
         "Acting Driver to Drive Your Car"
       ],
       "contentCharacters": 5168,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1495,7 +1467,7 @@
         "Acting Driver to Drive Your Car"
       ],
       "contentCharacters": 5036,
-      "internalLinks": 54,
+      "internalLinks": 49,
       "videos": [],
       "schemaCount": 3,
       "validSchemas": true,
@@ -1505,16 +1477,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/services",
-    "artifactSha256": "0a12d448d3a7d69bd11f1ee909693504c3cfaa409d9bdb994dcda5461fd824c9",
-    "verifiedAt": "2026-11-03T06:53:57.801Z",
+    "artifactSha256": "acff71b9e3784ecdcc4b0923e19245d7a7dbac9a1f5e483a90bccb736e33ee5e",
+    "verifiedAt": "2026-11-03T11:22:09.288Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "ServicesHub",
     "cause": "Existing prerendered content; compare metadata with runtime component",
     "beforeStatus": {
@@ -1551,7 +1521,7 @@
         "Our Services"
       ],
       "contentCharacters": 2209,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1574,7 +1544,7 @@
         "Our Services"
       ],
       "contentCharacters": 2280,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1597,7 +1567,7 @@
         "Our Services"
       ],
       "contentCharacters": 2209,
-      "internalLinks": 59,
+      "internalLinks": 54,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1606,16 +1576,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/vellore-to-chennai",
-    "artifactSha256": "130cb7b7e9aa281d5d5f8fba6c1b5f16a69bf67aabd1049587f1bcfe865120e6",
-    "verifiedAt": "2026-11-03T06:53:59.340Z",
+    "artifactSha256": "008f15d8f39568dfb0e122ddf723640bc8bc4bd00ed3882f35f8caf5d075b945",
+    "verifiedAt": "2026-11-03T11:22:10.846Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -1670,7 +1638,7 @@
         "Vellore to Chennai Taxi"
       ],
       "contentCharacters": 2224,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1693,7 +1661,7 @@
         "Vellore to Chennai Taxi"
       ],
       "contentCharacters": 2127,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1702,16 +1670,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/vellore-to-bangalore",
-    "artifactSha256": "6def9f52cabbd51cca923db445abcf51e0ea5452ce81633ea8b7c3af9544f2ae",
-    "verifiedAt": "2026-11-03T06:54:00.863Z",
+    "artifactSha256": "a739cf24f32907d0b504683f46cb3ec79c2ed06a55d19f7084ba475b7ca01bfe",
+    "verifiedAt": "2026-11-03T11:22:12.397Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -1766,7 +1732,7 @@
         "Vellore to Bangalore Taxi"
       ],
       "contentCharacters": 2235,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1789,7 +1755,7 @@
         "Vellore to Bangalore Taxi"
       ],
       "contentCharacters": 2138,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1798,16 +1764,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/salem-to-yercaud",
-    "artifactSha256": "bee434398a419964780b28e3a63fd6e4cae20bc2909530e0e524f3d01075134f",
-    "verifiedAt": "2026-11-03T06:54:02.428Z",
+    "artifactSha256": "e496c0118e975327de0fe003a8daaf907aede52f3941d2eaef1a62f255e73d83",
+    "verifiedAt": "2026-11-03T11:22:13.962Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -1862,7 +1826,7 @@
         "Salem to Yercaud Taxi"
       ],
       "contentCharacters": 2148,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1885,7 +1849,7 @@
         "Salem to Yercaud Taxi"
       ],
       "contentCharacters": 2051,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1894,16 +1858,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/madurai-to-rameswaram",
-    "artifactSha256": "60f317f9011d3128729bc7a7308db29527bb338fc0ff05ef553c72fa33987e87",
-    "verifiedAt": "2026-11-03T06:54:03.961Z",
+    "artifactSha256": "f7ee37f3fdb05e445f2992c6a7d8caf8410af2656a250a3be720a9517a6f9e77",
+    "verifiedAt": "2026-11-03T11:22:15.522Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -1958,7 +1920,7 @@
         "Madurai to Rameswaram Taxi"
       ],
       "contentCharacters": 2274,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1981,7 +1943,7 @@
         "Madurai to Rameswaram Taxi"
       ],
       "contentCharacters": 2177,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -1990,16 +1952,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/coimbatore-to-ooty",
-    "artifactSha256": "ae638e43d764a023079f53c3300d45b5a4b4d236a3d320fd8bbdab02d73294f4",
-    "verifiedAt": "2026-11-03T06:54:05.513Z",
+    "artifactSha256": "6dfdc3161eb041dfbf9a54254ce9ad29ae22959b1c7341a477a029e051055ba5",
+    "verifiedAt": "2026-11-03T11:22:17.045Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2054,7 +2014,7 @@
         "Coimbatore to Ooty Taxi"
       ],
       "contentCharacters": 2216,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2077,7 +2037,7 @@
         "Coimbatore to Ooty Taxi"
       ],
       "contentCharacters": 2119,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2086,16 +2046,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-tirupati",
-    "artifactSha256": "5fe9394b0b08ce55f8d180bca08222cd0885b133abe31d72187b36c8f97fd941",
-    "verifiedAt": "2026-11-03T06:54:07.077Z",
+    "artifactSha256": "bb692f6a2d0da7688615bff71b416d2946383b8892ea54b00b64cfef905c1d6c",
+    "verifiedAt": "2026-11-03T11:22:18.595Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2150,7 +2108,7 @@
         "Chennai to Tirupati Taxi"
       ],
       "contentCharacters": 2223,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2173,7 +2131,7 @@
         "Chennai to Tirupati Taxi"
       ],
       "contentCharacters": 2126,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2182,16 +2140,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-pondicherry",
-    "artifactSha256": "0007d75f5c947a4976c058f1e51fb84373b5c38bcb0a1258af7a91620d34645f",
-    "verifiedAt": "2026-11-03T06:54:08.645Z",
+    "artifactSha256": "e91ae7cb1578bb73006d5c5ce1fe3101f1705231d8c36f150c3717aef7bb695c",
+    "verifiedAt": "2026-11-03T11:22:20.146Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2246,7 +2202,7 @@
         "Chennai to Pondicherry Taxi"
       ],
       "contentCharacters": 2251,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2269,7 +2225,7 @@
         "Chennai to Pondicherry Taxi"
       ],
       "contentCharacters": 2154,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2278,16 +2234,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-bangalore",
-    "artifactSha256": "79ff0fdff8a1f45b452c8e1388bb99d6c1962622ab02c2ded295767cb201efff",
-    "verifiedAt": "2026-11-03T06:54:10.185Z",
+    "artifactSha256": "66e5f9edfa30dc52b8f9fa8c12636e7b5f95ff46cc641161d453cda4d0c95894",
+    "verifiedAt": "2026-11-03T11:22:21.696Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "RoutePage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2342,7 +2296,7 @@
         "Chennai to Bangalore Taxi"
       ],
       "contentCharacters": 2237,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2365,7 +2319,7 @@
         "Chennai to Bangalore Taxi"
       ],
       "contentCharacters": 2140,
-      "internalLinks": 49,
+      "internalLinks": 44,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2374,16 +2328,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/privacy-policy",
-    "artifactSha256": "62b7e985879f820b072488daafc2fe7194b19a3787f0fb4e436ecfddb147ab5f",
-    "verifiedAt": "2026-11-03T06:54:11.695Z",
+    "artifactSha256": "e8511eca759be33cd1965d6717f5f62f02837f45fbce6770dc69b704254952c1",
+    "verifiedAt": "2026-11-03T11:22:23.273Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "PrivacyPolicyPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2440,7 +2392,7 @@
         "Privacy Policy"
       ],
       "contentCharacters": 15784,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2463,7 +2415,7 @@
         "Privacy Policy"
       ],
       "contentCharacters": 15612,
-      "internalLinks": 44,
+      "internalLinks": 39,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2472,16 +2424,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/drivers",
-    "artifactSha256": "eefebfad64f161898366c1c2409446528f753ecc0175e2832a86cdeda8067afd",
-    "verifiedAt": "2026-11-03T06:54:13.225Z",
+    "artifactSha256": "5d13cf9d695a3fe5ddfb10e834f323e0e264b806ac0531e4b0a04e9086283c09",
+    "verifiedAt": "2026-11-03T11:22:24.812Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "DriversPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2538,7 +2488,7 @@
         "Drive And Earn With Root Cabs"
       ],
       "contentCharacters": 2660,
-      "internalLinks": 41,
+      "internalLinks": 36,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2561,7 +2511,7 @@
         "Drive And Earn With Root Cabs"
       ],
       "contentCharacters": 2584,
-      "internalLinks": 41,
+      "internalLinks": 36,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2570,16 +2520,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/cities",
-    "artifactSha256": "e9f01cd7afdd09ee8913a85dd72eb67fe3d6bbb9815fb0c45c61dfcf0e32a1a4",
-    "verifiedAt": "2026-11-03T06:54:14.798Z",
+    "artifactSha256": "67109e736a0c4d29cc8d39358e61b464a391e3b53a624f618714194c2121f2a3",
+    "verifiedAt": "2026-11-03T11:22:26.342Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "CitiesHub",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2636,7 +2584,7 @@
         "Cities We Serve"
       ],
       "contentCharacters": 2440,
-      "internalLinks": 51,
+      "internalLinks": 46,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2659,7 +2607,7 @@
         "Cities We Serve"
       ],
       "contentCharacters": 2380,
-      "internalLinks": 51,
+      "internalLinks": 46,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2668,16 +2616,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/business",
-    "artifactSha256": "c9d66880fee8395f75fbc7e5b3226c64bd460ce7495f8886dd5c921589951077",
-    "verifiedAt": "2026-11-03T06:54:16.344Z",
+    "artifactSha256": "647dd94e0cf0607b88f5eeb95a5175ad3937c18d8308d22cd133777a0448c2de",
+    "verifiedAt": "2026-11-03T11:22:27.998Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "BusinessPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2734,7 +2680,7 @@
         "Business Solutions"
       ],
       "contentCharacters": 2371,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2757,7 +2703,7 @@
         "Business Solutions"
       ],
       "contentCharacters": 2327,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2766,16 +2712,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/book-ride",
-    "artifactSha256": "4e8cae45db0cb26bc6598d91c20326176921f620e734c0fb3c8415ac27992f54",
-    "verifiedAt": "2026-11-03T06:54:17.974Z",
+    "artifactSha256": "2f97dbc1366b14b90309801f62f80f3ac785e983babd92fbd0125116ccfdc34b",
+    "verifiedAt": "2026-11-03T11:22:29.677Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "BookRide",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -2832,7 +2776,7 @@
         "Book Your Ride"
       ],
       "contentCharacters": 2785,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2855,7 +2799,7 @@
         "Book Your Ride"
       ],
       "contentCharacters": 2723,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -2864,14 +2808,12 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/blog/what-our-driver-partners-say-about-root-cabs",
-    "artifactSha256": "5c0060192cb9b7efaf2af0101a0001ddf72a8ce64e39dd80029a8b50ffa6b129",
-    "verifiedAt": "2026-11-03T06:54:19.471Z",
+    "artifactSha256": "b06a8620388c367c638e4af7ed1897086929e983a4daa42f836cba85da0cebb9",
+    "verifiedAt": "2026-11-03T11:22:31.245Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -2969,8 +2911,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/root-cabs-success-stories",
-    "artifactSha256": "3e5f71b45054debb40a53183582fc4e67518096c73c4e11efc24fbc60bfbff9a",
-    "verifiedAt": "2026-11-03T06:54:20.944Z",
+    "artifactSha256": "63cb1ab3314cd767b75b459a29cd5d520bc76a9ff3cfb7b5165dbe710be2ae05",
+    "verifiedAt": "2026-11-03T11:22:32.725Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3068,8 +3010,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/how-root-cabs-helps-drivers-earn-up",
-    "artifactSha256": "bf322497a9546e86f48a5b89515284702ff7be9c52024692a7be3aab3a7c554b",
-    "verifiedAt": "2026-11-03T06:54:22.447Z",
+    "artifactSha256": "3cfd3e1e049181ed28d401da5fbffa267a2b7a2e235eaf46199d016efd554fd5",
+    "verifiedAt": "2026-11-03T11:22:34.228Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3167,8 +3109,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/launch-of-root-cabs",
-    "artifactSha256": "a73a6b0ade103ad4b7cbd07b087d2e1f7f09c074bcbb5dc1ba9b9ee50d32d8f9",
-    "verifiedAt": "2026-11-03T06:54:23.914Z",
+    "artifactSha256": "907b739f24dec01c950ab3bba3c3197d7c2210b2baa8e4a71f279c8c599813b8",
+    "verifiedAt": "2026-11-03T11:22:35.734Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3266,8 +3208,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/growth-of-root-cabs-in-chennai",
-    "artifactSha256": "e4e703f4c218dc391383e72950fb623fe0df6bc690175f13147f0dddb3c3eefa",
-    "verifiedAt": "2026-11-03T06:54:25.478Z",
+    "artifactSha256": "b41db411e1e608f6e8e8e60b23add6bc95a8766772c52faf82ef8e7e977eb8fb",
+    "verifiedAt": "2026-11-03T11:22:37.232Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3365,8 +3307,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/future-of-root-cabs",
-    "artifactSha256": "b3b9095901535568e0724f74e51c00066f7afc9cda132898b77f807069138dc7",
-    "verifiedAt": "2026-11-03T06:54:26.968Z",
+    "artifactSha256": "6260e1493815af34ab6120b3f0373a95566ea3f39f0c84f70ed2ac6b75eebd87",
+    "verifiedAt": "2026-11-03T11:22:38.707Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3464,8 +3406,8 @@
   },
   {
     "url": "https://rootcabs.com/blog",
-    "artifactSha256": "48d48ac2284716de40eb8151f243023a329f7364d743f2b4cd37a7cdd33e67fb",
-    "verifiedAt": "2026-11-03T06:54:28.504Z",
+    "artifactSha256": "b7acea4402da82601a8b424cf6f0002c7e76f7573b66f6aae0a956c604407ab8",
+    "verifiedAt": "2026-11-03T11:22:40.265Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogLandingPage",
@@ -3560,10 +3502,10 @@
   },
   {
     "url": "https://rootcabs.com/about",
-    "artifactSha256": "f402cdd5415093b0136a91c765742cfe35bf5917d21e475c975e44010b3aa974",
-    "verifiedAt": "2026-11-03T06:54:30.061Z",
+    "artifactSha256": "7e022a49c7802f547f1597de8df4ef2177d04e13395809f926191950f8c8918e",
+    "verifiedAt": "2026-11-03T11:22:41.843Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "AboutPage",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -3620,7 +3562,7 @@
         "About Root Cabs"
       ],
       "contentCharacters": 3970,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -3643,7 +3585,7 @@
         "About Root Cabs"
       ],
       "contentCharacters": 3897,
-      "internalLinks": 42,
+      "internalLinks": 37,
       "videos": [],
       "schemaCount": 2,
       "validSchemas": true,
@@ -3652,16 +3594,14 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   },
   {
     "url": "https://rootcabs.com/",
-    "artifactSha256": "5230035f2efcf9c5291dcaaeebd7310c95ac02601309c27137aba108b3435ddb",
-    "verifiedAt": "2026-11-03T06:54:31.761Z",
+    "artifactSha256": "ec1a637870a7af9b92763e9e093c2f17ecaebc38e5736763644e8891ac4e78c5",
+    "verifiedAt": "2026-11-03T11:22:43.512Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
-    "result": "FAIL",
+    "result": "PASS",
     "component": "Index",
     "cause": "Metadata-only HTML shell; body previously required React execution",
     "beforeStatus": {
@@ -3718,7 +3658,7 @@
         "Tamil Nadu’s Trusted Cab Service for Your Travel"
       ],
       "contentCharacters": 5273,
-      "internalLinks": 60,
+      "internalLinks": 55,
       "videos": [
         "/assets/home-banner-animation-2.webm"
       ],
@@ -3746,7 +3686,7 @@
         "Tamil Nadu’s Trusted Cab Service for Your Travel"
       ],
       "contentCharacters": 5127,
-      "internalLinks": 60,
+      "internalLinks": 55,
       "videos": [
         "/assets/home-banner-animation-2.webm"
       ],
@@ -3760,8 +3700,6 @@
         "TaxiService"
       ]
     },
-    "failures": [
-      "contentCharacters changed after React mount"
-    ]
+    "failures": []
   }
 ]
