@@ -29,7 +29,7 @@ const homepageServices = [
   {
     name: "Acting Driver",
     description: "Book a professional driver to drive your own car for local or outstation journeys.",
-    fare: "Starting at Rs. 500/100km",
+    fare: "Starting at Rs. 600/4 hrs",
     href: "/services/acting-driver",
     icon: <img src={assetPath("/assets/home-service-acting-driver.webp")} alt="Acting Driver service" className="h-12 w-12 object-contain" />,
   },
@@ -50,14 +50,14 @@ const homepageServices = [
   {
     name: "Bike Taxi",
     description: "A faster and budget-friendly option for nearby trips.",
-    fare: "Starting at Rs. 25/2km",
+    fare: "Starting at Rs. 90/2km",
     href: "/book-ride",
     icon: <img src={assetPath("/assets/home-service-bike-taxi.webp")} alt="Bike Taxi service" className="h-12 w-12 object-contain" />,
   },
   {
     name: "Hourly Package",
     description: "Keep a cab for multiple stops with flexible hourly travel plans.",
-    fare: "Starting at Rs. 100/3km",
+    fare: "Starting at Rs. 449/2 hrs (base fare Rs. 100/3km)",
     href: "/book-ride",
     icon: <img src={assetPath("/assets/chennai-service-hourly-package.webp")} alt="Hourly Package service" className="h-12 w-12 object-contain" />,
   },

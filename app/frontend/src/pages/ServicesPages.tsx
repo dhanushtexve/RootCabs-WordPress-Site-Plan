@@ -1298,7 +1298,7 @@ export function ServicePage() {
                 Local Taxi Service for Your Daily Needs
               </h1>
               <p className="mt-3 text-sm font-semibold text-white/78">
-                Starting at ₹100 · Available across multiple cities in Tamil Nadu
+                Starting at ₹90 · Available across multiple cities in Tamil Nadu
               </p>
             </div>
             <p className="max-w-3xl text-base leading-7 text-white/82 md:text-lg">
@@ -1341,7 +1341,7 @@ export function ServicePage() {
                 Airport Taxi Service for Easy Pickup and Drop
               </h1>
               <p className="mt-3 text-sm font-semibold text-white/78">
-                Starting at ₹499. Available for airport pickups and drop-offs
+                Starting at ₹300. Available for airport pickups and drop-offs
               </p>
             </div>
             <p className="max-w-3xl text-base leading-7 text-white/82 md:text-lg">
@@ -1426,7 +1426,7 @@ export function ServicePage() {
                 Acting Driver to Drive Your Car
               </h1>
               <p className="mt-3 text-sm font-semibold text-white/78">
-                Starting at ₹200. Available for local and outstation travel
+                Starting at ₹600. Available for local and outstation travel
               </p>
             </div>
             <p className="max-w-3xl text-base leading-7 text-white/82 md:text-lg">
@@ -1469,7 +1469,7 @@ export function ServicePage() {
                 Parcel Service for Your Door-to-Door Deliveries
               </h1>
               <p className="mt-3 text-sm font-semibold text-white/78">
-                Starting at ₹45. Available for quick city deliveries
+                Starting at ₹50. Available for quick city deliveries
               </p>
             </div>
             <p className="max-w-3xl text-base leading-7 text-white/82 md:text-lg">
@@ -1512,7 +1512,7 @@ export function ServicePage() {
                 Auto Rides for Your Daily Plans
               </h1>
               <p className="mt-3 text-sm font-semibold text-white/78">
-                Starting at ₹49 · Available for short city trips
+                Starting at ₹100 · Available for short city trips
               </p>
             </div>
             <p className="max-w-3xl text-base leading-7 text-white/82 md:text-lg">

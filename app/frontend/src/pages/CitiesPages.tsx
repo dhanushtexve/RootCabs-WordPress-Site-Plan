@@ -52,48 +52,56 @@ const trichyServices = [
   {
     slug: "local-taxi",
     title: "Local Taxi",
+    fare: "Starting at ₹90/3 km",
     description: "Travel comfortably for office, shopping, hospital visits, station pickups, family outings, or other trips around Trichy. Our taxi in Trichy service gives you a simple way to reach places across the city.",
     icon: <img src={assetPath("/assets/chennai-service-local.webp")} alt="Local Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "outstation",
     title: "Outstation Taxi",
+    fare: "Starting at ₹300/20 km",
     description: "Plan your journey outside the city for holidays, family visits, business travel, temple trips, or weekend plans. Our outstation service gives you a comfortable cab for travelling to destinations beyond Trichy.",
     icon: <img src={assetPath("/assets/chennai-service-outstation.webp")} alt="Outstation Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "one-way-taxi",
     title: "One-Way Taxi",
+    fare: "Starting at ₹300/20 km",
     description: "Our one way taxi Trichy service lets you book only the trip you need, making it convenient for airport transfers, family visits, and long journeys.",
     icon: <img src={assetPath("/assets/chennai-service-one-way.webp")} alt="One-Way Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "hourly-package",
     title: "Hourly Package",
+    fare: "Starting at ₹100/3 km",
     description: "Keep a cab available when your day includes several stops around Trichy. Choose an hourly package for meetings, shopping, family plans, appointments, or city visits without booking a separate ride each time.",
     icon: <img src={assetPath("/assets/chennai-service-hourly-package.webp")} alt="Hourly Package service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "acting-driver",
     title: "Acting Driver",
+    fare: "Starting at ₹500/100 km",
     description: "Enjoy travelling in your own car while a professional driver takes care of the driving. This service works well for functions, long drives, late-night travel, family occasions, or whenever you need a driver.",
     icon: <img src={assetPath("/assets/chennai-service-acting-driver.webp")} alt="Acting Driver service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "auto",
     title: "Auto Rickshaw",
+    fare: "Starting at ₹100/2 km",
     description: "Choose an auto for short rides around Trichy, including market visits, station trips, shopping, work, or nearby travel. It is an easy option when you need to get around the city for everyday plans.",
     icon: <img src={assetPath("/assets/chennai-service-auto.webp")} alt="Auto Rickshaw service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "bike-taxi",
     title: "Bike Taxi",
+    fare: "Starting at ₹25/2 km",
     description: "Book a bike taxi for short trips to work, college, shops, stations, or nearby places. It gives you a convenient option when you need a ride around Trichy.",
     icon: <img src={assetPath("/assets/chennai-service-bike-taxi.webp")} alt="Bike Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     slug: "parcel-delivery",
     title: "Parcel Delivery",
+    fare: "Starting at ₹50/1 km",
     description: "Send documents, packages, gifts, or other small items to someone across Trichy without travelling there yourself. Our parcel delivery service helps you send what you need while you carry on with your day.",
     icon: <img src={assetPath("/assets/chennai-service-parcel.webp")} alt="Parcel Delivery service icon" className="h-8 w-8 object-contain" />,
   },
@@ -144,7 +152,7 @@ const salemServices = [
     title: "Local Taxi",
     description:
       "Book a local cab for office trips, shopping, hospital visits, railway station drops, or other rides within the city. Our taxi service in Salem helps you travel from one place to another without making things complicated.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹120/3 km",
     href: "/services/local-taxi",
   },
   {
@@ -152,7 +160,7 @@ const salemServices = [
     title: "Auto Rickshaw",
     description:
       "Book an Auto ride in Salem for short trips, including markets, bus stands, shops, and nearby areas. It is a good choice when you only need to travel a short distance.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹100/2 km",
     href: "/services/auto",
   },
   {
@@ -160,7 +168,7 @@ const salemServices = [
     title: "One Way Taxi",
     description:
       "Travelling outside Salem without a return trip? A one-way taxi in Salem lets you book only the journey you need for work, family visits, or travel to another city.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹300/20 km",
     href: "/book-ride",
   },
   {
@@ -168,7 +176,7 @@ const salemServices = [
     title: "Outstation Taxi",
     description:
       "Book an outstation cabs in Salem for trips to nearby towns and other cities. From family functions to weekend travel or a Salem to Yercaud cab, you can choose a ride based on your plan.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹300/20 km",
     href: "/services/outstation",
   },
   {
@@ -176,7 +184,7 @@ const salemServices = [
     title: "Hourly Packages",
     description:
       "Have more than one place to visit in a day? With an hourly package, you can keep the same cab for a set time and cover different stops in Salem.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹699/2 hrs",
     href: "/book-ride",
   },
   {
@@ -184,7 +192,7 @@ const salemServices = [
     title: "Acting Driver",
     description:
       "Travel in your own car while a professional acting driver drives for you. It is useful for family functions, late-night trips, long drives, or days when you prefer not to drive.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹600/4 hrs",
     href: "/services/acting-driver",
   },
   {
@@ -192,7 +200,7 @@ const salemServices = [
     title: "Bike Taxi",
     description:
       "Choose a bike taxi for short solo trips in Salem. It works well for office travel, college, appointments, shopping, or other nearby trips.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹25/2 km",
     href: "/book-ride",
   },
   {
@@ -200,7 +208,7 @@ const salemServices = [
     title: "Parcel Delivery",
     description:
       "Send documents, small packages, and other items within the available service area. It is useful when you need to send something without going to the location yourself.",
-    fare: "Starting at ₹",
+    fare: "Starting at ₹50/1 km",
     href: "/services/parcel-delivery",
   },
 ] as const;
@@ -806,48 +814,56 @@ const tiruppurOutstationRoutes = [
 const tiruppurServices = [
   {
     title: "Local Taxi",
+    fare: "Starting at ₹90/3 km",
     href: "/services/local-taxi",
     description: "Book a local cab for office trips, shopping, hospital visits, railway station drops, or other rides within the city. Our taxi service in Tiruppur helps you travel from one place to another without making things complicated.",
     icon: <img src={assetPath("/assets/chennai-service-local.webp")} alt="Local Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "One Way Taxi",
+    fare: "Starting at ₹300/20 km",
     href: "/book-ride",
     description: "One-way travel is easier when the ride fits your plan. Our one way drop taxi Tirupur service is ideal for airport drops, business trips, family visits, and travel to another city without booking a return ride.",
     icon: <img src={assetPath("/assets/chennai-service-one-way.webp")} alt="One Way Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Outstation Taxi",
+    fare: "Starting at ₹300/20 km",
     href: "/services/outstation",
     description: "Plan longer trips from Tiruppur with a cab that suits your travel plans. Choose a one-way or round trip for family visits, weekend trips, business travel, or journeys to nearby cities and towns.",
     icon: <img src={assetPath("/assets/chennai-service-outstation.webp")} alt="Outstation Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Auto Rickshaw",
+    fare: "Starting at ₹100/2 km",
     href: "/services/auto",
     description: "Book an auto for short trips to markets, shops, offices, railway stations, or nearby areas. It is a convenient choice when you need a simple ride for getting around Tiruppur during the day.",
     icon: <img src={assetPath("/assets/chennai-service-auto.webp")} alt="Auto Rickshaw service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Bike Taxi",
+    fare: "Starting at ₹25/2 km",
     href: "/book-ride",
     description: "Choose a bike taxi when you are travelling alone and want a quick ride across the city. It works well for office commutes, short errands, appointments, and other everyday trips around Tiruppur.",
     icon: <img src={assetPath("/assets/chennai-service-bike-taxi.webp")} alt="Bike Taxi service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Acting Driver",
+    fare: "Starting at ₹500/100 km",
     href: "/services/acting-driver",
     description: "Travel in your own car while a professional driver takes care of the driving. This service is useful for family functions, long journeys, late-night trips, or days when you simply prefer not to drive.",
     icon: <img src={assetPath("/assets/chennai-service-acting-driver.webp")} alt="Acting Driver service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Hourly Packages",
+    fare: "Starting at ₹100/3 km",
     href: "/book-ride",
     description: "Keep a cab with you for a few hours when you have several places to visit. Hourly packages are useful for shopping, meetings, appointments, family visits, and other plans with multiple stops.",
     icon: <img src={assetPath("/assets/chennai-service-hourly-package.webp")} alt="Hourly Package service icon" className="h-8 w-8 object-contain" />,
   },
   {
     title: "Parcel Delivery",
+    fare: "Starting at ₹50/1 km",
     href: "/services/parcel-delivery",
     description: "Send documents, packages, or small items across Tiruppur without making the trip yourself. Parcel delivery is useful when you need something picked up and delivered to another location within the city.",
     icon: <img src={assetPath("/assets/chennai-service-parcel.webp")} alt="Parcel Delivery service icon" className="h-8 w-8 object-contain" />,
@@ -1955,6 +1971,7 @@ function TiruppurServicesSection() {
                 <div className="scale-150 opacity-90">{service.icon}</div>
               </div>
               <h3 className="font-heading text-xl font-bold text-[#111827]">{service.title}</h3>
+              <p className="mt-1 text-sm font-medium text-primary">{service.fare}</p>
               <p className="mt-3 text-sm leading-6 text-muted-foreground">{service.description}</p>
             </div>
           </Link>
@@ -3261,6 +3278,7 @@ export function CityPage({
                       <div className="scale-150 opacity-90">{service.icon}</div>
                     </div>
                     <h3 className="font-heading text-xl font-bold text-[#111827]">{service.title}</h3>
+                    <p className="mt-1 text-sm font-medium text-primary">{service.fare}</p>
                     <p className="mt-3 text-sm leading-6 text-muted-foreground">{service.description}</p>
                   </div>
                 </Link>
