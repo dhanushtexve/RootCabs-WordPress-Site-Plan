@@ -125,8 +125,11 @@ type AddressSearchItem = AddressSuggestion & {
   placeID?: string;
   placeid?: string;
   googlePlaceId?: string;
+  zone?: string;
+  zoneName?: string;
+  serviceZone?: string;
   place?: { placeId?: string; place_id?: string; id?: string };
-  location?: { placeId?: string; place_id?: string; id?: string; lat?: number; lng?: number; latitude?: number; longitude?: number };
+  location?: { placeId?: string; place_id?: string; id?: string; lat?: number; lng?: number; latitude?: number; longitude?: number; zone?: string; zoneName?: string; serviceZone?: string; city?: string };
 };
 
 type AddressSearchResponse = {
@@ -767,7 +770,7 @@ export async function confirmCustomerBooking(bookingId: string | number, quoteRe
 
 export async function searchAddressDetailed(
   address: string,
-  options: { allowLocalFallback?: boolean; requirePlaceId?: boolean } = {},
+  options: { allowLocalFallback?: boolean; requirePlaceId?: boolean; latitude?: number; longitude?: number } = {},
 ) {
   if (!BOOKING_API_CONFIGURED && !import.meta.env.DEV) {
     if (options.allowLocalFallback === false) {
@@ -778,7 +781,7 @@ export async function searchAddressDetailed(
   }
 
   const payload = await requestJson<AddressSearchResponse>(
-    `/search-address?address=${encodeURIComponent(address)}`,
+    `/website/search-address-detailed?address=${encodeURIComponent(address)}&lat=${options.latitude ?? 13.0827}&long=${options.longitude ?? 80.2707}`,
     {
       method: "GET",
     },
@@ -795,6 +798,15 @@ export async function searchAddressDetailed(
     const rawLocation = raw.location;
     const latitude = raw.latitude ?? raw.lat ?? rawLocation?.latitude ?? rawLocation?.lat;
     const longitude = raw.longitude ?? raw.lng ?? rawLocation?.longitude ?? rawLocation?.lng;
+    const zone =
+      raw.zone ||
+      raw.zoneName ||
+      raw.serviceZone ||
+      rawLocation?.zone ||
+      rawLocation?.zoneName ||
+      rawLocation?.serviceZone ||
+      raw.city ||
+      rawLocation?.city;
     const resolvedAddress =
       raw.fullText ||
       raw.address ||
@@ -826,6 +838,7 @@ export async function searchAddressDetailed(
         raw.id,
       ...(typeof latitude === "number" ? { latitude } : {}),
       ...(typeof longitude === "number" ? { longitude } : {}),
+      ...(zone ? { zone } : {}),
     };
   }).filter((suggestion) => Boolean(
     suggestion.address && (!options.requirePlaceId || suggestion.placeId),

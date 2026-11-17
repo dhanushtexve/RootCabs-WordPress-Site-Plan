@@ -617,34 +617,12 @@ export default function BookRide() {
     type: "pickup" | "drop",
   ) => {
     const address = suggestion.address || suggestion.name;
-    if (tripType !== "acting-driver") {
-      let resolved = suggestion;
-      if (!hasValidCoordinates(suggestion.latitude, suggestion.longitude) && suggestion.placeId) {
-        try {
-          const coordinates = await getAddressLatLong(address, suggestion.placeId);
-          resolved = { ...suggestion, latitude: coordinates.lat, longitude: coordinates.lng };
-        } catch {
-          setBookingError("Unable to locate that address. Please select it again.");
-          return;
-        }
-      }
-      if (type === "pickup") {
-        setSelectedPickup(resolved);
-        setFrom(address);
-      } else {
-        setSelectedDrop(resolved);
-        setTo(address);
-      }
-      return;
-    }
-
+    let resolved = suggestion;
     try {
-      const coordinates = await getAddressLatLong(address, suggestion.placeId);
-      const resolved = {
-        ...suggestion,
-        latitude: coordinates.lat,
-        longitude: coordinates.lng,
-      };
+      if (!hasValidCoordinates(suggestion.latitude, suggestion.longitude)) {
+        const coordinates = await getAddressLatLong(address, suggestion.placeId);
+        resolved = { ...suggestion, latitude: coordinates.lat, longitude: coordinates.lng };
+      }
       if (type === "pickup") {
         setSelectedPickup(resolved);
         setFrom(address);
@@ -672,12 +650,10 @@ export default function BookRide() {
 
   const hasSelectedPickup = Boolean(
     selectedPickup?.address &&
-      (tripType !== "acting-driver" || selectedPickup.placeId) &&
       hasValidCoordinates(selectedPickup.latitude, selectedPickup.longitude),
   );
   const hasSelectedDrop = Boolean(
     selectedDrop?.address &&
-      (tripType !== "acting-driver" || selectedDrop.placeId) &&
       hasValidCoordinates(selectedDrop.latitude, selectedDrop.longitude),
   );
   const hasSelectedSenderAddress = Boolean(
@@ -918,9 +894,7 @@ export default function BookRide() {
 
     const timeoutId = window.setTimeout(async () => {
       try {
-        const suggestions = await searchAddressDetailed(query, {
-          requirePlaceId: tripType === "acting-driver" || tripType === "parcel",
-        });
+        const suggestions = await searchAddressDetailed(query);
         if (isCurrent) setFromSuggestions(suggestions);
       } catch {
         if (isCurrent) setFromSuggestions([]);
@@ -955,9 +929,7 @@ export default function BookRide() {
 
     const timeoutId = window.setTimeout(async () => {
       try {
-        const suggestions = await searchAddressDetailed(query, {
-          requirePlaceId: tripType === "acting-driver" || tripType === "parcel",
-        });
+        const suggestions = await searchAddressDetailed(query);
         if (isCurrent) setToSuggestions(suggestions);
       } catch {
         if (isCurrent) setToSuggestions([]);
@@ -1006,7 +978,7 @@ export default function BookRide() {
 
     const timeoutId = window.setTimeout(async () => {
       try {
-        const suggestions = await searchAddressDetailed(query, { requirePlaceId: true });
+        const suggestions = await searchAddressDetailed(query);
         if (isCurrent) setSenderAddressSuggestions(suggestions);
       } catch {
         if (isCurrent) setSenderAddressSuggestions([]);
@@ -1037,7 +1009,7 @@ export default function BookRide() {
 
     const timeoutId = window.setTimeout(async () => {
       try {
-        const suggestions = await searchAddressDetailed(query, { requirePlaceId: true });
+        const suggestions = await searchAddressDetailed(query);
         if (isCurrent) setReceiverAddressSuggestions(suggestions);
       } catch {
         if (isCurrent) setReceiverAddressSuggestions([]);

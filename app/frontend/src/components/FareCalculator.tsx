@@ -4,16 +4,39 @@ import { Calculator, MapPin, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { cities } from "@/data/siteData";
 import { FareEstimateData, FareEstimateRequest, getFareEstimate } from "@/lib/fareEstimate";
 import { searchAddressDetailed } from "@/lib/bookRideAuth";
 import { cn } from "@/lib/utils";
 
 const allLocations = [
-  ...cities.map((c) => c.name),
-  "Bangalore", "Pondicherry", "Tirupati", "Ooty", "Kodaikanal", "Rameswaram",
-  "Yercaud", "Thanjavur", "Mahabalipuram", "Hosur",
+  "Chennai",
+  "Coimbatore",
+  "Vellore",
+  "Madurai",
+  "Tiruchirappalli",
+  "Salem",
+  "Tiruppur",
+  "Kanchipuram",
+  "Tiruvannamalai",
+  "Ranipet",
+  "Kumbakonam",
 ];
+
+// Coordinates are only used to seed the detailed address lookup. The backend
+// still resolves the final pickup/drop location and calculates the fare.
+const locationCoordinates: Record<string, { latitude: number; longitude: number }> = {
+  Chennai: { latitude: 13.0827, longitude: 80.2707 },
+  Vellore: { latitude: 12.9165, longitude: 79.1325 },
+  Coimbatore: { latitude: 11.0168, longitude: 76.9558 },
+  Madurai: { latitude: 9.9252, longitude: 78.1198 },
+  Tiruchirappalli: { latitude: 10.7905, longitude: 78.7047 },
+  Salem: { latitude: 11.6643, longitude: 78.1460 },
+  Kumbakonam: { latitude: 10.9601, longitude: 79.3845 },
+  Tiruppur: { latitude: 11.1085, longitude: 77.3411 },
+  Kanchipuram: { latitude: 12.8342, longitude: 79.7036 },
+  Tiruvannamalai: { latitude: 12.2253, longitude: 79.0747 },
+  Ranipet: { latitude: 12.9249, longitude: 79.3333 },
+};
 
 const routeUnavailableMessage =
   "This route is not available for fare calculation right now. Please select another pickup or destination. If you need help, call support at +91 8608606474.";
@@ -35,7 +58,7 @@ export default function FareCalculator({
 }: FareCalculatorProps) {
   const [from, setFrom] = useState(defaultFrom);
   const [to, setTo] = useState(defaultTo);
-  const [vehicle, setVehicle] = useState<FareEstimateRequest["cabType"]>("Sedan");
+  const [category, setCategory] = useState<FareEstimateRequest["category"]>("Economy Go");
   const [result, setResult] = useState<FareEstimateData | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
@@ -54,8 +77,8 @@ export default function FareCalculator({
 
     try {
       const [fromMatches, toMatches] = await Promise.all([
-        searchAddressDetailed(from, { allowLocalFallback: false }),
-        searchAddressDetailed(to, { allowLocalFallback: false }),
+        searchAddressDetailed(from, { allowLocalFallback: false, ...locationCoordinates[from] }),
+        searchAddressDetailed(to, { allowLocalFallback: false, ...locationCoordinates[to] }),
       ]);
       const pickup = fromMatches.find((item) => typeof item.latitude === "number" && typeof item.longitude === "number");
       const drop = toMatches.find((item) => typeof item.latitude === "number" && typeof item.longitude === "number");
@@ -63,9 +86,12 @@ export default function FareCalculator({
       if (!pickup || !drop) {
         throw new Error(routeUnavailableMessage);
       }
+      const pickupZone = pickup.zone || pickup.city;
+      if (!pickupZone) throw new Error(routeUnavailableMessage);
 
       const estimate = await getFareEstimate({
-        cabType: vehicle,
+        category,
+        zone: pickupZone,
         pickupLat: pickup.latitude as number,
         pickupLong: pickup.longitude as number,
         dropLat: drop.latitude as number,
@@ -117,7 +143,7 @@ export default function FareCalculator({
             <SelectTrigger className="cursor-pointer">
               <SelectValue placeholder="Select pickup" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent side="bottom" avoidCollisions={false}>
               {allLocations.map((loc) => (
                 <SelectItem key={loc} value={loc} className="cursor-pointer">{loc}</SelectItem>
               ))}
@@ -131,7 +157,7 @@ export default function FareCalculator({
             <SelectTrigger className="cursor-pointer">
               <SelectValue placeholder="Select destination" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent side="bottom" avoidCollisions={false}>
               {destinationLocations.map((loc) => (
                 <SelectItem key={loc} value={loc} className="cursor-pointer">{loc}</SelectItem>
               ))}
@@ -140,16 +166,16 @@ export default function FareCalculator({
         </div>
 
         <div>
-          <Label className={cn("text-sm font-medium mb-1.5 block", isLocalTaxiVariant && "text-[#4B587C]")}>Vehicle</Label>
-          <Select value={vehicle} onValueChange={(value) => setVehicle(value as FareEstimateRequest["cabType"])}>
+          <Label className={cn("text-sm font-medium mb-1.5 block", isLocalTaxiVariant && "text-[#4B587C]")}>Category</Label>
+          <Select value={category} onValueChange={(value) => setCategory(value as FareEstimateRequest["category"])}>
             <SelectTrigger className="cursor-pointer">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="Mini" className="cursor-pointer">Mini (Hatchback)</SelectItem>
-              <SelectItem value="Sedan" className="cursor-pointer">Sedan (Swift Dzire)</SelectItem>
-              <SelectItem value="SUV" className="cursor-pointer">SUV (Innova/Ertiga)</SelectItem>
-              <SelectItem value="MUV" className="cursor-pointer">MUV (Innova Crysta)</SelectItem>
+            <SelectContent side="bottom" avoidCollisions={false}>
+              <SelectItem value="Economy Go" className="cursor-pointer">Economy Go</SelectItem>
+              <SelectItem value="Comfort" className="cursor-pointer">Comfort</SelectItem>
+              <SelectItem value="Premium" className="cursor-pointer">Premium</SelectItem>
+              <SelectItem value="Premium XL" className="cursor-pointer">Premium XL</SelectItem>
             </SelectContent>
           </Select>
         </div>

@@ -32,15 +32,17 @@ test('OTP session creation, Indian number normalization and renewed credentials'
   assert.equal(storage.get('rootcabs_booking_customer_id'), '123');
 });
 
-test('address suggestions preserve place IDs, alternate coordinate shapes and filtering', async () => {
-  mock(() => ({ success: true, data: [{ name: 'Station', fullText: 'Station, Chennai', place_id: 'mock-place', location: { lat: 13.08, lng: 80.27 } }, { name: 'Missing place', address: 'Incomplete' }] }));
+test('address suggestions use the response city as zone when no explicit zone is returned', async () => {
+  mock(() => ({ success: true, data: [{ name: 'Station', fullText: 'Station, Chennai', place_id: 'mock-place', city: 'Chennai', location: { lat: 13.08, lng: 80.27 } }, { name: 'Missing place', address: 'Incomplete' }] }));
   const result = await api.searchAddressDetailed('Station', { requirePlaceId: true });
   assert.equal(result.length, 1);
   assert.equal(result[0].address, 'Station, Chennai');
   assert.equal(result[0].placeId, 'mock-place');
   assert.equal(result[0].latitude, 13.08);
   assert.equal(result[0].longitude, 80.27);
+  assert.equal(result[0].zone, 'Chennai');
   assert.equal(calls[0].headers.token, 'mock-renewed');
+  assert.match(calls[0].url, /\/website\/search-address-detailed\?address=Station&lat=13\.0827&long=80\.2707$/);
 });
 
 test('zone/category catalog and package requests preserve request parameters', async () => {

@@ -1,5 +1,6 @@
 export interface FareEstimateRequest {
-  cabType: "Mini" | "Sedan" | "SUV" | "MUV";
+  category: "Economy Go" | "Comfort" | "Premium" | "Premium XL";
+  zone: string;
   pickupLat: number;
   pickupLong: number;
   dropLat: number;
@@ -13,7 +14,8 @@ const BOOKING_API_BASE_URL = import.meta.env.DEV
 export interface FareEstimateData {
   from: string;
   to: string;
-  cabType: string;
+  cabType?: string;
+  category?: string;
   zone?: string;
   distanceKm: number;
   duration: string;
@@ -55,7 +57,8 @@ export async function getFareEstimate(request: FareEstimateRequest): Promise<Far
       pickupLong: request.pickupLong,
       dropLat: request.dropLat,
       dropLong: request.dropLong,
-      carType: request.cabType,
+      category: request.category,
+      zone: request.zone,
     }),
   });
 

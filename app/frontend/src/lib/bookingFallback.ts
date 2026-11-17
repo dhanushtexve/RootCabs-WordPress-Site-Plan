@@ -3,6 +3,7 @@ import { cities, landmarks, routes, fareRates } from "@/data/siteData";
 export type AddressSuggestion = {
   name: string;
   address: string;
+  zone?: string;
   placeId?: string;
   place_id?: string;
   city?: string;
