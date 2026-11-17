@@ -1462,13 +1462,14 @@ export function CitiesHub() {
                   business travel, and long-distance journeys.
                 </p>
               </div>
-              <div className="flex justify-center lg:col-span-2">
+              <div className="flex justify-center lg:justify-start">
                 <Link to="/drivers" className="pt-2">
                   <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                     Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
                 </Link>
               </div>
+              <div className="flex justify-center lg:justify-start"><Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link></div>
             </div>
           </section>
           <AppDownloadCard />
@@ -1953,7 +1954,8 @@ function ChennaiServicesSection() {
 
 function TiruppurServicesSection() {
   const [showAll, setShowAll] = useState(false);
-  const visibleServices = showAll ? tiruppurServices : tiruppurServices.slice(0, 6);
+  const availableServices = tiruppurServices.filter((service) => service.title !== "Bike Taxi" && service.title !== "Parcel Delivery");
+  const visibleServices = showAll ? availableServices : availableServices.slice(0, 6);
 
   return (
     <section>
@@ -1977,7 +1979,7 @@ function TiruppurServicesSection() {
           </Link>
         ))}
       </div>
-      {tiruppurServices.length > 6 && (
+      {availableServices.length > 6 && (
         <div className="mt-6 flex justify-center">
           <Button
             type="button"
@@ -2258,12 +2260,13 @@ function SalemDriverSection() {
             </p>
           </div>
         </div>
-        <div className="mt-6 flex justify-center">
+        <div className="mt-6 grid gap-4 lg:grid-cols-2">
           <Link to="/drivers">
             <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
               Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
+          <Link to="/book-ride?tripType=acting-driver"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
         </div>
       </div>
     </section>
@@ -2293,12 +2296,13 @@ function TrichyDriverSection() {
             </p>
           </Link>
         </div>
-        <div className="mt-6 flex justify-center">
+        <div className="mt-6 grid gap-4 lg:grid-cols-2">
           <Link to="/drivers">
             <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
               Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
+          <Link to="/book-ride?tripType=acting-driver"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
         </div>
       </div>
     </section>
@@ -2328,12 +2332,13 @@ function TiruppurDriverSection() {
             </p>
           </div>
         </div>
-        <div className="mt-6 flex justify-center">
+        <div className="mt-6 grid gap-4 lg:grid-cols-2">
           <Link to="/drivers">
             <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
               Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
+          <Link to="/book-ride?tripType=acting-driver"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
         </div>
       </div>
     </section>
@@ -2458,13 +2463,14 @@ function ChennaiActingDriverSection() {
             visits, family functions, late-night returns, business travel, and long-distance journeys.
           </p>
         </div>
-        <div className="flex justify-center lg:col-span-2">
+        <div className="flex justify-center lg:justify-start">
           <Link to="/drivers" className="pt-2">
             <Button className="cursor-pointer bg-primary hover:bg-primary/90">
               Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
         </div>
+        <div className="flex justify-center lg:justify-start"><Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="cursor-pointer bg-primary hover:bg-primary/90">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link></div>
       </div>
     </section>
   );
@@ -2541,13 +2547,14 @@ function VelloreActingDriverSection() {
             visits, family functions, late-night returns, business travel, and long-distance journeys.
           </p>
         </div>
-        <div className="flex justify-center lg:col-span-2">
+        <div className="flex justify-center lg:justify-start">
           <Link to="/drivers" className="pt-2">
             <Button className="cursor-pointer bg-primary hover:bg-primary/90">
               Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
         </div>
+        <div className="flex justify-center lg:justify-start"><Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="cursor-pointer bg-primary hover:bg-primary/90">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link></div>
       </div>
     </section>
   );
@@ -2716,7 +2723,8 @@ export function KumbakonamPage() {
         <section className="mt-0 lg:-mt-24">
           <FareCalculator defaultFrom="Kumbakonam" showBookNowButton />
         </section>
-        <section className="mt-12">
+        {/* Explore Our Services is temporarily hidden on the Kumbakonam page. */}
+        {false && <section className="mt-12">
           <h2 className="mt-2 font-heading text-2xl font-bold text-[#1E2A6E] md:text-3xl">Explore Our Services</h2>
           <p className="mt-3 text-sm leading-6 text-muted-foreground md:text-base">
             A simpler way to plan everyday travel around Kumbakonam.
@@ -2744,7 +2752,7 @@ export function KumbakonamPage() {
               {showAllServices ? "Show Less" : "See More"}
             </Button>
           </div>
-        </section>
+        </section>}
         <section className="mt-12">
           <h2 className="font-heading text-2xl font-bold text-[#1E2A6E] md:text-3xl">
             Popular Routes from Kumbakonam
@@ -2915,12 +2923,13 @@ export function KumbakonamPage() {
                 </p>
               </div>
             </div>
-            <div className="mt-6 flex justify-center">
+            <div className="mt-6 grid gap-4 lg:grid-cols-2">
               <Link to="/drivers">
                 <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                   Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
+              <Link to="/book-ride?tripType=acting-driver"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
             </div>
           </div>
         </section>
@@ -3169,8 +3178,10 @@ export function CityPage({
   const usesExpandedCityHero = isChennai || isVellore || isCoimbatore || isSalem || isTiruppur || isTrichy;
   const cityBannerImage = cityBannerMap[city.slug];
   const heroBackgroundImage = cityBannerImage ?? "/assets/rootcabs-banner-home.png";
-  const visibleSalemServices = showAllSalemServices ? salemServices : salemServices.slice(0, 6);
-  const visibleTrichyServices = showAllTrichyServices ? trichyServices : trichyServices.slice(0, 6);
+  const availableSalemServices = salemServices.filter((service) => service.slug !== "bike-taxi" && service.slug !== "parcel-delivery");
+  const availableTrichyServices = trichyServices.filter((service) => service.slug !== "bike-taxi" && service.slug !== "parcel-delivery");
+  const visibleSalemServices = showAllSalemServices ? availableSalemServices : availableSalemServices.slice(0, 6);
+  const visibleTrichyServices = showAllTrichyServices ? availableTrichyServices : availableTrichyServices.slice(0, 6);
 
   return (
     <div className="w-full min-w-0 max-w-full overflow-x-hidden">
@@ -3284,7 +3295,7 @@ export function CityPage({
                 </Link>
               ))}
             </div>
-            {trichyServices.length > 6 && (
+            {availableTrichyServices.length > 6 && (
               <div className="mt-6 flex justify-center">
                 <Button
                   type="button"
@@ -3322,7 +3333,7 @@ export function CityPage({
                 </Link>
               ))}
             </div>
-            {salemServices.length > 6 && (
+            {availableSalemServices.length > 6 && (
               <div className="mt-6 flex justify-center">
                 <Button
                   type="button"
@@ -3338,7 +3349,7 @@ export function CityPage({
           <section>
             <h2 className="font-heading text-2xl md:text-3xl font-bold mb-6">Services Available in {city.name}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {city.services.map((sSlug) => {
+              {city.services.filter((sSlug) => sSlug !== "bike-taxi" && sSlug !== "parcel-delivery").map((sSlug) => {
                 const service = services.find((s) => s.slug === sSlug);
                 if (!service) return null;
                 return (

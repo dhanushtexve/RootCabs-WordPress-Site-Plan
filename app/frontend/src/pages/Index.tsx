@@ -705,6 +705,11 @@ export default function Index() {
               <p className="mt-3 text-sm leading-6 text-muted-foreground">
                 Earn up to ₹40,000 per month with one month of free subscription, low commission, daily payouts and additional incentives.
               </p>
+              <Link to="/drivers" className="mt-auto self-start pt-5">
+                <Button className="cursor-pointer bg-primary hover:bg-primary/90">
+                  Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </Link>
             </div>
             <div className="flex min-w-0 flex-col">
               <img src="/assets/home-acting-driver.png" alt="Acting driver service" className="h-52 w-full rounded-lg object-cover object-top sm:h-56 lg:h-64" />
@@ -713,11 +718,9 @@ export default function Index() {
                 Whether it’s a family function, hospital visit, late-night return, business trip, or a long drive,
                 book a professional acting driver and travel comfortably in your own car
               </p>
-            </div>
-            <div className="flex justify-center lg:col-span-2">
-              <Link to="/drivers" className="pt-2">
+              <Link to="/book-ride?tripType=acting-driver" className="mt-auto self-start pt-5">
                 <Button className="cursor-pointer bg-primary hover:bg-primary/90">
-                  Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
+                  Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
             </div>

@@ -544,7 +544,9 @@ export default function BookRide() {
   const [receiverAddressSuggestions, setReceiverAddressSuggestions] = useState<AddressSuggestion[]>([]);
   const [isSearchingSenderAddress, setIsSearchingSenderAddress] = useState(false);
   const [isSearchingReceiverAddress, setIsSearchingReceiverAddress] = useState(false);
-  const [tripType, setTripType] = useState("one-way");
+  const [tripType, setTripType] = useState(() =>
+    new URLSearchParams(window.location.search).get("tripType") === "acting-driver" ? "acting-driver" : "one-way"
+  );
   const [vehicle, setVehicle] = useState("sedan");
   const [rentalCategories, setRentalCategories] = useState<ServiceCategoryCatalogItem[]>([]);
   const [selectedRentalCategory, setSelectedRentalCategory] = useState("");
@@ -3101,12 +3103,15 @@ export default function BookRide() {
                 business travel, and long-distance journeys.
               </p>
             </div>
-            <div className="flex justify-center lg:col-span-2">
+            <div className="flex justify-center lg:justify-start">
               <a href="/drivers" className="pt-2">
                 <Button className="cursor-pointer bg-primary hover:bg-primary/90">
                   Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </a>
+            </div>
+            <div className="flex justify-center lg:justify-start">
+              <a href="/book-ride?tripType=acting-driver" className="pt-2"><Button className="cursor-pointer bg-primary hover:bg-primary/90">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></a>
             </div>
           </div>
         </div>

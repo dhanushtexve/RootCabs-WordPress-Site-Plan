@@ -1089,12 +1089,15 @@ export function ServicesHub() {
                 business travel, and long-distance journeys.
               </p>
             </div>
-            <div className="flex justify-center lg:col-span-2">
+            <div className="flex justify-center lg:justify-start">
               <Link to="/drivers" className="pt-2">
                 <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                   Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
+            </div>
+            <div className="flex justify-center lg:justify-start">
+              <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
             </div>
           </div>
         </section>
@@ -2637,12 +2640,15 @@ export function ServicePage() {
                     family travel, and longer journeys, making it a useful choice for a car service to airport.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>
@@ -2744,12 +2750,15 @@ export function ServicePage() {
                     driver manages the road, traffic, and longer highway stretches.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>
@@ -2779,12 +2788,15 @@ export function ServicePage() {
                     where you want someone else to handle the road.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>
@@ -2810,12 +2822,15 @@ export function ServicePage() {
                     Root Cabs gives you an easy way to get an experienced acting driver for your own car.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>
@@ -2842,12 +2857,15 @@ export function ServicePage() {
                     time you simply prefer not to drive yourself.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>
@@ -3001,12 +3019,15 @@ export function ServicePage() {
                       when you want the comfort of using your own vehicle.
                     </p>
                   </div>
-                  <div className="flex justify-center lg:col-span-2">
+                  <div className="flex justify-center lg:justify-start">
                     <Link to="/drivers" className="pt-2">
                       <Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">
                         Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
                     </Link>
+                  </div>
+                  <div className="flex justify-center lg:justify-start">
+                    <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="bg-[#1E2A6E] text-white hover:bg-[#17225E]">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
                   </div>
                 </div>
               </section>

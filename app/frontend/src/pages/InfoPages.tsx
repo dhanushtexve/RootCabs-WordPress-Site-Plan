@@ -1457,12 +1457,15 @@ export function AboutPage() {
                   business travel, and long-distance journeys.
                 </p>
               </div>
-              <div className="flex justify-center lg:col-span-2">
+              <div className="flex justify-center lg:justify-start">
                 <Link to="/drivers" className="pt-2">
                   <Button className="cursor-pointer bg-primary hover:bg-primary/90">
                     Join as Root Partner <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
                 </Link>
+              </div>
+              <div className="flex justify-center lg:justify-start">
+                <Link to="/book-ride?tripType=acting-driver" className="pt-2"><Button className="cursor-pointer bg-primary hover:bg-primary/90">Hire an Acting Driver <ArrowRight className="ml-2 h-4 w-4" /></Button></Link>
               </div>
             </div>
           </div>
