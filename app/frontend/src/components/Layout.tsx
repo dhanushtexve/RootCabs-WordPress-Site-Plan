@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Phone, Mail, ChevronDown, MapPin, Car, Plane, Navigation, User, Package, Bike, Facebook } from "lucide-react";
+import { Menu, X, ChevronDown, MapPin, Car, Plane, Navigation, User, Package, Bike, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cities, services, companyInfo } from "@/data/siteData";
 
@@ -210,15 +210,21 @@ function Footer() {
           <p className="mb-4 text-sm font-semibold text-white">
             Unit of TEXVE Innovations Private Limited
           </p>
-          <div className="mt-4 space-y-2 text-sm">
-            <a href={`tel:${companyInfo.phone}`} className="flex items-center gap-2 hover:text-yellow-300 cursor-pointer">
-              <Phone className="w-4 h-4" /> {companyInfo.phone}
-            </a>
-            <a href={`mailto:${companyInfo.email}`} className="flex items-center gap-2 hover:text-yellow-300 cursor-pointer">
-              <Mail className="w-4 h-4" /> {companyInfo.email}
-            </a>
+          <div className="space-y-4 text-sm leading-6">
+            <div>
+              <p className="font-semibold text-white">Corporate Office</p>
+              <address className="not-italic">
+                Tek Meadows, Rajiv Gandhi Salai, Sholinganallur, Chennai, Tamil Nadu 600119
+              </address>
+            </div>
+            <div>
+              <p className="font-semibold text-white">Attachment Office</p>
+              <address className="not-italic">
+                No. 7/62, 2nd Floor, Shop Number 2, V.G. Pushpa Nagar, Bharath Street, Medavakkam, Chennai, Tamil Nadu 600100
+              </address>
+            </div>
           </div>
-          <div className="mt-5">
+          <div className="mt-5 lg:hidden">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-white/80">Follow Us</p>
             <div className="flex items-center gap-3">
               <a
@@ -299,6 +305,47 @@ function Footer() {
             <li><Link to="/terms-of-use" className="hover:text-yellow-300 transition-colors cursor-pointer">Terms of Service</Link></li>
             <li><Link to="/wallet-policy" className="hover:text-yellow-300 transition-colors cursor-pointer">Wallet Policy</Link></li>
           </ul>
+          <div className="mt-6 hidden lg:block">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-white/80">Follow Us</p>
+            <div className="flex items-center gap-3">
+              <a
+                href="https://www.youtube.com/@RootCabsOfficial"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="Root Cabs on YouTube"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 transition-colors hover:border-yellow-300"
+              >
+                <img src="/assets/social/youtube.png" alt="" className="h-5 w-5 object-contain" />
+              </a>
+              <a
+                href="https://www.facebook.com/p/Root-Cabs-61575197818182/"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="Root Cabs on Facebook"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-yellow-300 hover:text-yellow-300"
+              >
+                <Facebook className="h-4.5 w-4.5" />
+              </a>
+              <a
+                href="https://www.instagram.com/rootcabs/"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="Root Cabs on Instagram"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 transition-colors hover:border-yellow-300"
+              >
+                <img src="/assets/social/instagram.png" alt="" className="h-5 w-5 object-contain" />
+              </a>
+              <a
+                href="https://x.com/RootCabs"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="Root Cabs on X"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 transition-colors hover:border-yellow-300"
+              >
+                <img src="/assets/social/twitter.png" alt="" className="h-5 w-5 object-contain" />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
 
