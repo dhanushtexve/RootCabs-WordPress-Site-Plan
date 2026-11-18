@@ -182,8 +182,8 @@ const riderExperiences = [
 const homepageCities = [
   { name: "Chennai", services: "6 services", href: "/taxi-in-chennai" },
   { name: "Vellore", services: "6 services", href: "/taxi-in-vellore" },
-  { name: "Coimbatore", services: "5 services", href: "/taxi-in-coimbatore" },
-  { name: "Madurai", services: "5 services", href: "/taxi-in-madurai" },
+  // { name: "Coimbatore", services: "5 services", href: "/taxi-in-coimbatore" },
+  // { name: "Madurai", services: "5 services", href: "/taxi-in-madurai" },
   { name: "Trichy", services: "5 services", href: "/taxi-in-trichy" },
   { name: "Salem", services: "4 services", href: "/taxi-in-salem" },
   { name: "Tirupur", services: "4 services", href: "/taxi-in-tiruppur" },

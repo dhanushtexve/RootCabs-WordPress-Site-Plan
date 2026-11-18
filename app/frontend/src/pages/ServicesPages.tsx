@@ -2433,16 +2433,15 @@ export function ServicePage() {
                   {isAirportTaxiService ? (
                     <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
                       {airportTaxiCities.map((city) => (
-                        <Link
+                        <div
                           key={city.slug}
-                          to={`/${city.slug}/${service.slug}`}
-                          className="group overflow-hidden rounded-2xl border border-[#DCE3F1] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+                          className="overflow-hidden rounded-2xl border border-[#DCE3F1] bg-white shadow-sm"
                         >
                           <div className="h-[170px] overflow-hidden bg-[#EEF3FF]">
                             <img
                               src={city.image}
                               alt={city.name}
-                              className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+                              className="h-full w-full object-cover object-center"
                             />
                           </div>
                           <div className="space-y-3 p-5">
@@ -2457,7 +2456,7 @@ export function ServicePage() {
                             </div>
                             <p className="text-sm leading-7 text-[#4B587C]">{city.description}</p>
                           </div>
-                        </Link>
+                        </div>
                       ))}
                     </div>
                   ) : (
