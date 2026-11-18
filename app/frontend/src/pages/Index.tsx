@@ -56,8 +56,8 @@ const homepageServices = [
   },
   {
     name: "Hourly Package",
-    description: "Keep a cab for multiple stops with flexible hourly travel plans.",
-    fare: "Starting at Rs. 449/2 hrs (base fare Rs. 100/3km)",
+    description: "Keep a cab for multiple stops with flexible hourly plans at a base fare of ₹100/3 km.",
+    fare: "Starting at Rs. 449/2 hrs",
     href: "/book-ride",
     icon: <img src={assetPath("/assets/chennai-service-hourly-package.webp")} alt="Hourly Package service" className="h-12 w-12 object-contain" />,
   },
