@@ -202,6 +202,10 @@ const homepageFaqs = [
     a: "Root Cabs offers local rides, airport transfers, one-way taxis, outstation trips, hourly packages, autos, bike taxis and acting driver services.",
   },
   {
+    q: "Is Root Cabs Available Across Tamil Nadu?",
+    a: "Yes, Root Cabs currently offers its services in Chennai, Vellore, Trichy, Kanchipuram, Salem, Kumbakonam and Tiruppur, making everyday travel convenient and reliable across these cities.",
+  },
+  {
     q: "Can I Schedule A Cab For A Future Date?",
     a: "Yes. You can pre-book a taxi for a future date and time, making it easier to plan airport transfers, office trips and outstation journeys.",
   },
@@ -365,6 +369,14 @@ export default function Index() {
         },
         {
           "@type": "Question",
+          name: "Is Root Cabs available across Tamil Nadu?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, Root Cabs currently offers its services in Chennai, Vellore, Trichy, Kanchipuram, Salem, Kumbakonam and Tiruppur, making everyday travel convenient and reliable across these cities.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "Can I schedule a cab for a future date?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -435,7 +447,9 @@ export default function Index() {
                 Tamil Nadu’s Trusted Cab Service for Your Travel
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-7 text-white/82 md:text-lg">
-                Book local rides, airport transfers and outstation trips through a reliable online taxi booking service across 10+ cities. Travel with verified drivers, transparent fares and dependable support.
+                <span className="md:block">Book local rides, airport transfers and outstation trips across Tamil Nadu.</span>{" "}
+                <span className="md:block">Choose reliable online taxi booking across 10+ cities.</span>{" "}
+                <span className="md:block">Travel with verified drivers, transparent fares and dependable support.</span>
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link to="/book-ride">

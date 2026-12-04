@@ -1,8 +1,8 @@
 [
   {
     "url": "https://rootcabs.com/wallet-policy",
-    "artifactSha256": "ea6ee369dfb8e4fa9559136f48416eb382685a24cac7dd7e29a7901c7ccbd91e",
-    "verifiedAt": "2026-11-23T05:42:25.137Z",
+    "artifactSha256": "b4f33b23f4a35120a7e08c322cb23db72d2cfb1d0daccc5a85783a87727e9574",
+    "verifiedAt": "2026-12-04T05:56:11.076Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "WalletPolicyPage",
@@ -97,8 +97,8 @@
   },
   {
     "url": "https://rootcabs.com/terms-of-use",
-    "artifactSha256": "68b60ee46adec2ba23c42a152f9a4b145da30a19acb24bb53381090ad3b7e6e2",
-    "verifiedAt": "2026-11-23T05:42:26.762Z",
+    "artifactSha256": "aa080f445d80457e7d1fd3b249b5dd65c5a849014ac40687371499423480e81b",
+    "verifiedAt": "2026-12-04T05:56:12.632Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "TermsOfUsePage",
@@ -193,8 +193,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-vellore",
-    "artifactSha256": "63f84461fcf30d9986c1f973d167fd8ca718d78504a370fd31ce7e33e6aeb8e6",
-    "verifiedAt": "2026-11-23T05:42:28.552Z",
+    "artifactSha256": "cd056a91d1de75e9a7ed50f7d558186974570329acdf6be76394d97ccf93113f",
+    "verifiedAt": "2026-12-04T05:56:14.365Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CityPage",
@@ -289,8 +289,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-trichy",
-    "artifactSha256": "052f342322b17f2d135898cba9d909cb6a1dbf8e0caa485f43c4f7345acfee0a",
-    "verifiedAt": "2026-11-23T05:42:30.291Z",
+    "artifactSha256": "7afdfbab8ad43e01ee25912bbc744a6d24d84f1d6784b9640212f2c1f516c92d",
+    "verifiedAt": "2026-12-04T05:56:16.063Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CityPage",
@@ -383,8 +383,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-tiruppur",
-    "artifactSha256": "736d8557f65c591fb714aee9da089f790e8e82f790d9bbed6b3af45128eb91db",
-    "verifiedAt": "2026-11-23T05:42:32.026Z",
+    "artifactSha256": "59dc5d8ff3d924db0083ecefa30c44dd8f274fcaf93b84a01cc15c117bc29607",
+    "verifiedAt": "2026-12-04T05:56:17.742Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CityPage",
@@ -477,8 +477,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-salem",
-    "artifactSha256": "99a5369b47071107eccc88ec2ea35632ae8ae473b0c7a9c345c0943082c09d21",
-    "verifiedAt": "2026-11-23T05:42:33.798Z",
+    "artifactSha256": "07da27a5b5e77138ec93b25a80b8a52c22d2079aa4bf8fc21c09319c6a2ac22c",
+    "verifiedAt": "2026-12-04T05:56:19.424Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CityPage",
@@ -573,8 +573,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-kumbakonam",
-    "artifactSha256": "fde267fb14d1883e55142fd01f8a7edd208dc43f47d3127783efe3723fc98554",
-    "verifiedAt": "2026-11-23T05:42:35.566Z",
+    "artifactSha256": "6e08ec6e614e30605aa33550f4904cea0d8e354204645c2f291a274b34d75769",
+    "verifiedAt": "2026-12-04T05:56:21.069Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "KumbakonamPage",
@@ -669,8 +669,8 @@
   },
   {
     "url": "https://rootcabs.com/taxi-in-chennai",
-    "artifactSha256": "942fd911fa1e2a013532023987a771369b7c45634ea4982a37b04f54c5e487d6",
-    "verifiedAt": "2026-11-23T05:42:37.318Z",
+    "artifactSha256": "42e2c491568e0b370e5493f4ee74e79aa640c9eea190732924ac147762011426",
+    "verifiedAt": "2026-12-04T05:56:22.665Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CityPage",
@@ -765,8 +765,8 @@
   },
   {
     "url": "https://rootcabs.com/support",
-    "artifactSha256": "b10b4fd87aef836d146d0e514d8f7be80b942b8e4e6cea44e50fda9838a9014e",
-    "verifiedAt": "2026-11-23T05:42:38.975Z",
+    "artifactSha256": "0b23bb7fd1318b26d69ca99b2228276e02ce83c3108c23dca084ea3897a09f56",
+    "verifiedAt": "2026-12-04T05:56:24.277Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "SupportPage",
@@ -869,8 +869,8 @@
   },
   {
     "url": "https://rootcabs.com/services/parcel-delivery",
-    "artifactSha256": "f5f6b289f4e68486ca0e441ea5505341feae4f008d6ea94a330e4a317691eb08",
-    "verifiedAt": "2026-11-23T05:42:40.720Z",
+    "artifactSha256": "20c277802a42c860cb50252f96f044fa6b4ad6453fee6e1b0be7c7477b0a7970",
+    "verifiedAt": "2026-12-04T05:56:25.866Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -971,8 +971,8 @@
   },
   {
     "url": "https://rootcabs.com/services/local-taxi",
-    "artifactSha256": "b1b70b86dc9363a58f8fae35b6ce4f1938ee7582bdeedafb72fa8a8c412c3d65",
-    "verifiedAt": "2026-11-23T05:42:42.490Z",
+    "artifactSha256": "0712d5fd1afa99bf6975f55ad5c4cfd6578f7916b65406a42feefaf0bde2488e",
+    "verifiedAt": "2026-12-04T05:56:27.483Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -1073,8 +1073,8 @@
   },
   {
     "url": "https://rootcabs.com/services/outstation",
-    "artifactSha256": "a498123299b9bab68c33964a20ba0d5a496490c335024b92e69815bf40dfc375",
-    "verifiedAt": "2026-11-23T05:42:44.260Z",
+    "artifactSha256": "9963bd4a64946df26885bdc2717358e211082c3093190bc2c0af12c54a19f460",
+    "verifiedAt": "2026-12-04T05:56:29.089Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -1175,8 +1175,8 @@
   },
   {
     "url": "https://rootcabs.com/services/auto",
-    "artifactSha256": "ada4edb04ca45733dd5c95c6fab08c8fb04c2f73eef7154f6259343fbcc2f518",
-    "verifiedAt": "2026-11-23T05:42:46.043Z",
+    "artifactSha256": "43e05250fc31f0eee6c3492a64d2359cb9479c5220a37d1e1af4241fe5f874c8",
+    "verifiedAt": "2026-12-04T05:56:30.704Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -1277,8 +1277,8 @@
   },
   {
     "url": "https://rootcabs.com/services/airport-taxi",
-    "artifactSha256": "21e0e1df2a53208774622442d5144c7e51ef8e615103e3adf15d08eb25c2ae69",
-    "verifiedAt": "2026-11-23T05:42:47.773Z",
+    "artifactSha256": "d8a0cfee3e9887e3de675d78cce961bc3c04c0fc553683240160663aa68e463c",
+    "verifiedAt": "2026-12-04T05:56:32.265Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -1379,8 +1379,8 @@
   },
   {
     "url": "https://rootcabs.com/services/acting-driver",
-    "artifactSha256": "b4967560d223808055541ac8a929ea7261af860ebb9c5bffcefc56a50c5ad9f7",
-    "verifiedAt": "2026-11-23T05:42:49.514Z",
+    "artifactSha256": "d7d380df2b981877915de537a1eef056d395cf9c34e21bbe85e9a57b5dccf9b4",
+    "verifiedAt": "2026-12-04T05:56:33.833Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicePage",
@@ -1481,8 +1481,8 @@
   },
   {
     "url": "https://rootcabs.com/services",
-    "artifactSha256": "929dee7b9fb747b1477d609c81d3425b85d69274bdaac72cda56488db9fe5144",
-    "verifiedAt": "2026-11-23T05:42:51.160Z",
+    "artifactSha256": "c3f9bd42929e612e40dd5f30f97b4effe651d7bbb6f06f33f2016d3a0c1035b1",
+    "verifiedAt": "2026-12-04T05:56:35.423Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "ServicesHub",
@@ -1580,8 +1580,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/vellore-to-chennai",
-    "artifactSha256": "0d58bc1113d8d5f14d2d4a9ac7fffff631e4ab334f5d3a6c1e84aa0027cdedf0",
-    "verifiedAt": "2026-11-23T05:42:52.921Z",
+    "artifactSha256": "1dfbdd1ef904018a5c28258448ab2d9128c4a76fc79de5613a043f8923f6d273",
+    "verifiedAt": "2026-12-04T05:56:36.956Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -1674,8 +1674,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/vellore-to-bangalore",
-    "artifactSha256": "06af8a719495361cdf87f46d0de3a871d49e911b8593221db0c3bfdc43edcde7",
-    "verifiedAt": "2026-11-23T05:42:54.523Z",
+    "artifactSha256": "04c48d90da1f55fcb04cab8138dd7cc18cc79adeec6bd58cf52d23bcccac6b7a",
+    "verifiedAt": "2026-12-04T05:56:38.478Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -1768,8 +1768,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/salem-to-yercaud",
-    "artifactSha256": "06cbfd2109de2d34ce892a2fe28238094fee5dcc587914f8c8421e05a8567f9a",
-    "verifiedAt": "2026-11-23T05:42:56.176Z",
+    "artifactSha256": "8a7190560304181b2a87ee68952e7880e3fb2584479e5c0a512cf6630bcbca1e",
+    "verifiedAt": "2026-12-04T05:56:40.015Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -1862,8 +1862,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/madurai-to-rameswaram",
-    "artifactSha256": "3ec2ab5ba8fc76edfa0ddddda06e4c3cbfa8179cf5c7a970ca54884a44767503",
-    "verifiedAt": "2026-11-23T05:42:57.800Z",
+    "artifactSha256": "34a46fe0b3a267a9d3c50922898dc2d894d41baf3599f9cdbd5e20e800477f05",
+    "verifiedAt": "2026-12-04T05:56:41.573Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -1956,8 +1956,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/coimbatore-to-ooty",
-    "artifactSha256": "e030a563068cf42089056cab2bb434a10739df026d5e3a4a106d4ed5d0a5bffc",
-    "verifiedAt": "2026-11-23T05:42:59.548Z",
+    "artifactSha256": "57432e1648a6907e9d49cdc912d64b79861b0a88ed49ec86778b16c2bc74bcf0",
+    "verifiedAt": "2026-12-04T05:56:43.097Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -2050,8 +2050,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-tirupati",
-    "artifactSha256": "975315a7191aeb6f751c6678e95d26a4381f8e7e55ba40afe533bb78089372f0",
-    "verifiedAt": "2026-11-23T05:43:01.232Z",
+    "artifactSha256": "c1307b3b786880c93d766e013a602fabe60f1e1511b49ee2538b0f3a8c9bd4ef",
+    "verifiedAt": "2026-12-04T05:56:44.610Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -2144,8 +2144,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-pondicherry",
-    "artifactSha256": "c81458dc98cc2cef5768e98d0d8d9d07c1eca8f7bc50b13f526bff8a6e4a7cbc",
-    "verifiedAt": "2026-11-23T05:43:02.959Z",
+    "artifactSha256": "20c4966567274a0049dcd8a424386bed83b71e326ab06ff9ed9873baea89367e",
+    "verifiedAt": "2026-12-04T05:56:46.111Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -2238,8 +2238,8 @@
   },
   {
     "url": "https://rootcabs.com/routes/chennai-to-bangalore",
-    "artifactSha256": "987529a050e5c2d6a230e95873af89db14e5f3e7672743a1cc597d8238a421de",
-    "verifiedAt": "2026-11-23T05:43:04.619Z",
+    "artifactSha256": "b4306f76b89936da0a8ea78bb78d1e2a468a2056b6fe815d805b090679480f08",
+    "verifiedAt": "2026-12-04T05:56:47.656Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "RoutePage",
@@ -2332,8 +2332,8 @@
   },
   {
     "url": "https://rootcabs.com/privacy-policy",
-    "artifactSha256": "4c0c1f725c080e5bae8ec9bc27464beb3a6dd5e60155ab1d209bcd9e1ae15192",
-    "verifiedAt": "2026-11-23T05:43:06.240Z",
+    "artifactSha256": "ee95e4cab6320290981bfe049e3d2bbca5c672dae009890885b21896da91efd0",
+    "verifiedAt": "2026-12-04T05:56:49.163Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "PrivacyPolicyPage",
@@ -2428,8 +2428,8 @@
   },
   {
     "url": "https://rootcabs.com/drivers",
-    "artifactSha256": "56648d00ea257b9065771f78c283c7c75dea549bf85f9c76c7cc567339cbbec1",
-    "verifiedAt": "2026-11-23T05:43:08.039Z",
+    "artifactSha256": "2057cd3d166440c526bc69a19973f05fb80223713450882f2a463fad2b9ce231",
+    "verifiedAt": "2026-12-04T05:56:50.673Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "DriversPage",
@@ -2524,8 +2524,8 @@
   },
   {
     "url": "https://rootcabs.com/cities",
-    "artifactSha256": "ec3c37f367e0e1bbc77bc7aac74c2cc1cee9e60579aac13414ca7cb543f5bd78",
-    "verifiedAt": "2026-11-23T05:43:09.727Z",
+    "artifactSha256": "a125e9b6b2b59f6b3a8e042b232f850fb97f1443e1f5ee52e03441a9586e1d35",
+    "verifiedAt": "2026-12-04T05:56:52.225Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "CitiesHub",
@@ -2620,8 +2620,8 @@
   },
   {
     "url": "https://rootcabs.com/business",
-    "artifactSha256": "2687224b604a48d36544bad181acd6b5ef5a037e5c06acebd9f41453e8dc7258",
-    "verifiedAt": "2026-11-23T05:43:12.507Z",
+    "artifactSha256": "54b36018d060fbd3f50cc3a2d0081d7c69c79e221ebc6108adb9539a90615881",
+    "verifiedAt": "2026-12-04T05:56:53.858Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BusinessPage",
@@ -2716,8 +2716,8 @@
   },
   {
     "url": "https://rootcabs.com/book-ride",
-    "artifactSha256": "90cf6bef2ee5d57886ce843781216ead02689b6490942ab475b5b4a617fa7538",
-    "verifiedAt": "2026-11-23T05:43:15.152Z",
+    "artifactSha256": "1dc6900c01fc826ff1a35b9074e8aea139d2c1ba5ae79b3a11b331f8f5e7217d",
+    "verifiedAt": "2026-12-04T05:56:55.497Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BookRide",
@@ -2812,8 +2812,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/what-our-driver-partners-say-about-root-cabs",
-    "artifactSha256": "5a1a92ac3b3de214cdd6681bba0a2c781f6c29d8b1f641556f5f0e344574e857",
-    "verifiedAt": "2026-11-23T05:43:17.434Z",
+    "artifactSha256": "9593e80a280087df0b7ff913dd0a82e1b12ef1d4d8db61fca758aff7cc90bb09",
+    "verifiedAt": "2026-12-04T05:56:57.013Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -2911,8 +2911,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/root-cabs-success-stories",
-    "artifactSha256": "f804a547abc242efd27f1d4e2b261a15f487507f30e036a3ac1189846f3fa642",
-    "verifiedAt": "2026-11-23T05:43:19.688Z",
+    "artifactSha256": "127f27138535f2f65efc37b8116ea3ac4969dcd73b860563f2a08aa45f3f7a11",
+    "verifiedAt": "2026-12-04T05:56:58.523Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3010,8 +3010,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/how-root-cabs-helps-drivers-earn-up",
-    "artifactSha256": "10e3df37b452f18b2f8680f10bd858523e93b0499287f4b274c6931a5b829a32",
-    "verifiedAt": "2026-11-23T05:43:22.202Z",
+    "artifactSha256": "8d8ece22e100ed02740861cde8ce8c66e532d0b1aea281c487552c20cbfa4359",
+    "verifiedAt": "2026-12-04T05:57:00.039Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3109,8 +3109,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/launch-of-root-cabs",
-    "artifactSha256": "4c64129ef109b98c63070be01ad0f9811ca7fb38f0e8b958a7ec2d829f7073d9",
-    "verifiedAt": "2026-11-23T05:43:24.730Z",
+    "artifactSha256": "0c702a28dfbfbd4827d1974e221dd8a3d8e794be3938c5b4efdf8e431fb55acf",
+    "verifiedAt": "2026-12-04T05:57:01.541Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3208,8 +3208,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/growth-of-root-cabs-in-chennai",
-    "artifactSha256": "9a256bd1ca0521f5d5462ca516ffb5daf852e362861c5acdf9804f4fa3f318ad",
-    "verifiedAt": "2026-11-23T05:43:27.243Z",
+    "artifactSha256": "8d6269a8d46a6534588020d9250a1089d199c4f3f0b251fd94dc73b5379e78f9",
+    "verifiedAt": "2026-12-04T05:57:03.038Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3307,8 +3307,8 @@
   },
   {
     "url": "https://rootcabs.com/blog/future-of-root-cabs",
-    "artifactSha256": "efe3a42dfc91282ea8e656ec619ff13abdd5e0ac81144cdd629f27d64880dbcd",
-    "verifiedAt": "2026-11-23T05:43:29.714Z",
+    "artifactSha256": "55c56500c3fe2ff814bb3a87bac93ad83ae0063f078191d56df4fa4e5fe9c28c",
+    "verifiedAt": "2026-12-04T05:57:04.523Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogRoutes",
@@ -3406,8 +3406,8 @@
   },
   {
     "url": "https://rootcabs.com/blog",
-    "artifactSha256": "c574cc8ca8dc3b51d87841900f3f75214c0faef86852268917eadf4dfd573929",
-    "verifiedAt": "2026-11-23T05:43:32.439Z",
+    "artifactSha256": "db9e5e7297c59acc9a854ab2ad6aa6d5e23767a1fa78e1c413e24dbcc02c2b79",
+    "verifiedAt": "2026-12-04T05:57:06.038Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "BlogLandingPage",
@@ -3502,8 +3502,8 @@
   },
   {
     "url": "https://rootcabs.com/about",
-    "artifactSha256": "0ff5399e5d7f20ace6706fb019a0889ffb6ee73112ec3f37c1f640f5e822635b",
-    "verifiedAt": "2026-11-23T05:43:34.909Z",
+    "artifactSha256": "8f01f9913c5e91f3c97a61a59cf601719366d8a88a93538e9bebd0cd98d91daf",
+    "verifiedAt": "2026-12-04T05:57:07.595Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "AboutPage",
@@ -3598,8 +3598,8 @@
   },
   {
     "url": "https://rootcabs.com/",
-    "artifactSha256": "3846d3bde177da548d0caa1b951226b7d680f77d398df79e64b9a473342c9e73",
-    "verifiedAt": "2026-11-23T05:43:37.569Z",
+    "artifactSha256": "5f101ecab756933634a5c5263a6a47bc324b1cc6aec74f9bc969a362e66d359a",
+    "verifiedAt": "2026-12-04T05:57:09.263Z",
     "evidence": "local HTTP with JavaScript disabled and automated browser reload",
     "result": "PASS",
     "component": "Index",
@@ -3657,7 +3657,7 @@
       "h1": [
         "Tamil Nadu’s Trusted Cab Service for Your Travel"
       ],
-      "contentCharacters": 5246,
+      "contentCharacters": 5296,
       "internalLinks": 54,
       "videos": [
         "/assets/home-banner-animation-2.webm"
@@ -3685,7 +3685,7 @@
       "h1": [
         "Tamil Nadu’s Trusted Cab Service for Your Travel"
       ],
-      "contentCharacters": 5104,
+      "contentCharacters": 5153,
       "internalLinks": 54,
       "videos": [
         "/assets/home-banner-animation-2.webm"
