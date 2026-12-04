@@ -10,6 +10,7 @@ import { companyInfo } from "@/data/siteData";
 
 const ASSET_VERSION = "20260806";
 const assetPath = (path: string) => `${path}?v=${ASSET_VERSION}`;
+const HOME_BANNER_VERSION = "20261204";
 
 const homepageServices = [
   {
@@ -424,8 +425,8 @@ export default function Index() {
       <section className="relative overflow-hidden bg-[#07143F] text-white md:min-h-[500px] md:bg-black">
           <video
             className="pointer-events-none hidden md:absolute md:inset-0 md:block md:h-full md:w-full md:bg-[#07143F] md:object-cover md:object-center"
-            src="/assets/home-banner-animation-2.webm"
-            poster="/assets/rootcabs-banner-home.png"
+            src={`/assets/home-banner-road-move.webm?v=${HOME_BANNER_VERSION}`}
+            poster={`/assets/home-banner-road-move-poster.webp?v=${HOME_BANNER_VERSION}`}
             preload="metadata"
             autoPlay
             muted
