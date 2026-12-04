@@ -42,7 +42,7 @@ test('address suggestions use the response city as zone when no explicit zone is
   assert.equal(result[0].longitude, 80.27);
   assert.equal(result[0].zone, 'Chennai');
   assert.equal(calls[0].headers.token, 'mock-renewed');
-  assert.match(calls[0].url, /\/website\/search-address-detailed\?address=Station&lat=13\.0827&long=80\.2707$/);
+  assert.match(calls[0].url, /\/website\/search-address-detailed\?address=Station$/);
 });
 
 test('zone/category catalog and package requests preserve request parameters', async () => {

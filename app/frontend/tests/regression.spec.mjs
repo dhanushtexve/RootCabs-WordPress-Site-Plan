@@ -37,9 +37,9 @@ async function verifyPhone(page) {
   await page.getByPlaceholder('Enter your name').fill('Test Rider');
   await expect(page.getByRole('button', { name: 'Send OTP', exact: true })).toBeDisabled();
   await page.getByPlaceholder('Enter 10-digit number').fill('9000000000');
-  await page.getByRole('button', { name: 'Send OTP', exact: true }).click();
+  await page.getByPlaceholder('Enter 10-digit number').press('Enter');
   await page.locator('input[data-input-otp]').fill('1234');
-  await page.getByRole('button', { name: 'Verify OTP', exact: true }).click();
+  await page.locator('input[data-input-otp]').press('Enter');
 }
 
 async function completeTrip(page) {
@@ -54,6 +54,25 @@ async function completeTrip(page) {
   await page.locator('input[type=date]').fill(tomorrow);
   await page.locator('input[type=time]').fill('12:00');
 }
+
+test('pressing Enter in the OTP input verifies the phone number', async ({ page }) => {
+  const calls = await mockBooking(page);
+  await verifyPhone(page);
+
+  await expect(page.locator('fieldset')).toHaveJSProperty('disabled', false);
+  expect(calls.some(call => call.path.endsWith('/otp-verify'))).toBe(true);
+});
+
+test('pressing Enter in the phone number input sends the OTP', async ({ page }) => {
+  const calls = await mockBooking(page);
+  await page.goto('/book-ride');
+  await page.getByPlaceholder('Enter your name').fill('Test Rider');
+  await page.getByPlaceholder('Enter 10-digit number').fill('9000000000');
+  await page.getByPlaceholder('Enter 10-digit number').press('Enter');
+
+  await expect(page.locator('input[data-input-otp]')).toBeVisible();
+  expect(calls.some(call => call.path.endsWith('/verify'))).toBe(true);
+});
 
 test('existing customer: mocked OTP, suggestions, zone/category, submission and session persistence', async ({ page }) => {
   const calls = await mockBooking(page);

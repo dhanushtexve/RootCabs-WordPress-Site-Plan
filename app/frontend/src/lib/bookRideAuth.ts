@@ -780,8 +780,14 @@ export async function searchAddressDetailed(
     return searchLocalAddresses(address);
   }
 
+  const query = new URLSearchParams({ address });
+  if (typeof options.latitude === "number" && typeof options.longitude === "number") {
+    query.set("lat", String(options.latitude));
+    query.set("long", String(options.longitude));
+  }
+
   const payload = await requestJson<AddressSearchResponse>(
-    `/website/search-address-detailed?address=${encodeURIComponent(address)}&lat=${options.latitude ?? 13.0827}&long=${options.longitude ?? 80.2707}`,
+    `/website/search-address-detailed?${query.toString()}`,
     {
       method: "GET",
     },

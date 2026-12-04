@@ -2001,11 +2001,21 @@ export default function BookRide() {
     }
   };
 
-  const handleVerifyOtp = async () => {
+  const handlePhoneEnter = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    if (event.key !== "Enter") return;
+
+    event.preventDefault();
+    if (!otpSent && !isSendingOtp && phoneNumber.trim().length === 10) {
+      void handleSendOtp();
+    }
+  };
+
+  const handleVerifyOtp = async (otpValue = otp) => {
     setOtpError("");
     setOtpStatus("");
 
-    if (!otp.trim()) {
+    const normalizedOtp = otpValue.trim();
+    if (!normalizedOtp) {
       setOtpError("Enter the OTP to verify your phone number.");
       return;
     }
@@ -2013,7 +2023,7 @@ export default function BookRide() {
     setIsVerifyingOtp(true);
 
     try {
-      const verification = await verifyBookingOtp(otp.trim(), BOOKING_DEVICE_TOKEN);
+      const verification = await verifyBookingOtp(normalizedOtp, BOOKING_DEVICE_TOKEN);
 
       if (verification.isNewCustomer === true) {
         if (!name.trim()) {
@@ -2039,6 +2049,16 @@ export default function BookRide() {
     } finally {
       setIsVerifyingOtp(false);
     }
+  };
+
+  const handleOtpEnter = (event: React.KeyboardEvent<HTMLDivElement>) => {
+    if (event.key !== "Enter" || !otpSent || phoneVerified || isVerifyingOtp) return;
+    const target = event.target;
+    if (!(target instanceof HTMLInputElement) || !target.hasAttribute("data-input-otp")) return;
+
+    event.preventDefault();
+    const enteredOtp = target.value.trim();
+    if (enteredOtp) void handleVerifyOtp(enteredOtp);
   };
 
   const confirmationPickup =
@@ -2161,12 +2181,12 @@ export default function BookRide() {
                   </div>
                   <div>
                     <Label className="mb-1.5 block text-sm font-medium">Phone Number <span className="text-red-600">*</span></Label>
-                    <div className={otpSent && !phoneVerified ? "grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_auto]" : "flex min-w-0 flex-col gap-2 sm:flex-row"}>
+                    <div onKeyDownCapture={handleOtpEnter} className={otpSent && !phoneVerified ? "grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_auto]" : "flex min-w-0 flex-col gap-2 sm:flex-row"}>
                       <div className={otpSent && !phoneVerified ? "col-span-full flex min-w-0 items-center rounded-md border border-input bg-background px-3" : "flex min-w-0 flex-1 items-center rounded-md border border-input bg-background px-3"}>
                         <span className="shrink-0 text-sm font-medium text-muted-foreground">+91</span>
-                        <Input value={phoneNumber} onChange={(e) => handlePhoneNumberChange(e.target.value)} placeholder="Enter 10-digit number" type="tel" inputMode="numeric" className="border-0 px-2 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0" />
+                        <Input value={phoneNumber} onChange={(e) => handlePhoneNumberChange(e.target.value)} onKeyDown={handlePhoneEnter} placeholder="Enter 10-digit number" type="tel" inputMode="numeric" className="border-0 px-2 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0" />
                       </div>
-                      {!otpSent ? <Button type="button" onClick={handleSendOtp} disabled={isSendingOtp || phoneNumber.length !== 10} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">{isSendingOtp ? "Sending..." : "Send OTP"}</Button> : !phoneVerified ? <><InputOTP maxLength={4} value={otp} onChange={setOtp} inputMode="numeric" containerClassName="min-w-0 justify-start"><InputOTPGroup><InputOTPSlot index={0} /><InputOTPSlot index={1} /><InputOTPSlot index={2} /><InputOTPSlot index={3} /></InputOTPGroup></InputOTP><Button type="button" onClick={handleVerifyOtp} disabled={isVerifyingOtp || !otp} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">{isVerifyingOtp ? "Verifying..." : "Verify OTP"}</Button></> : <span className="flex min-h-11 items-center px-3 text-sm font-semibold text-green-700">Verified</span>}
+                      {!otpSent ? <Button type="button" onClick={handleSendOtp} disabled={isSendingOtp || phoneNumber.length !== 10} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">{isSendingOtp ? "Sending..." : "Send OTP"}</Button> : !phoneVerified ? <><InputOTP maxLength={4} value={otp} onChange={setOtp} inputMode="numeric" containerClassName="min-w-0 justify-start"><InputOTPGroup><InputOTPSlot index={0} /><InputOTPSlot index={1} /><InputOTPSlot index={2} /><InputOTPSlot index={3} /></InputOTPGroup></InputOTP><Button type="button" onClick={() => void handleVerifyOtp()} disabled={isVerifyingOtp || !otp} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">{isVerifyingOtp ? "Verifying..." : "Verify OTP"}</Button></> : <span className="flex min-h-11 items-center px-3 text-sm font-semibold text-green-700">Verified</span>}
                     </div>
                     {phoneNumber.length > 10 && <p className="mt-2 text-xs font-medium text-red-700">Phone number must not exceed 10 digits.</p>}
                     {otpStatus && <p className="mt-2 text-xs font-medium text-green-700">{otpStatus}</p>}
@@ -2754,10 +2774,10 @@ export default function BookRide() {
                           <Label className="text-sm font-medium block">Sender Phone Number <span className="text-red-600">*</span></Label>
                         </div>
 
-                        <div className={otpSent && !phoneVerified ? "grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_auto]" : "flex min-w-0 flex-col gap-2 sm:flex-row"}>
+                        <div onKeyDownCapture={handleOtpEnter} className={otpSent && !phoneVerified ? "grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_auto]" : "flex min-w-0 flex-col gap-2 sm:flex-row"}>
                           <div className={otpSent && !phoneVerified ? "col-span-full flex min-w-0 items-center rounded-md border border-input bg-background px-3" : "flex min-w-0 flex-1 items-center rounded-md border border-input bg-background px-3"}>
                             <span className="shrink-0 text-sm font-medium text-muted-foreground">+91</span>
-                            <Input value={phoneNumber} onChange={(e) => handlePhoneNumberChange(e.target.value)} placeholder="Enter 10-digit number" type="tel" inputMode="numeric" className="border-0 px-2 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0" />
+                            <Input value={phoneNumber} onChange={(e) => handlePhoneNumberChange(e.target.value)} onKeyDown={handlePhoneEnter} placeholder="Enter 10-digit number" type="tel" inputMode="numeric" className="border-0 px-2 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0" />
                           </div>
                           {!otpSent ? (
                             <Button type="button" onClick={handleSendOtp} disabled={isSendingOtp || phoneNumber.length !== 10} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">
@@ -2768,7 +2788,7 @@ export default function BookRide() {
                               <InputOTP maxLength={4} value={otp} onChange={setOtp} inputMode="numeric" containerClassName="min-w-0 justify-start">
                                 <InputOTPGroup><InputOTPSlot index={0} /><InputOTPSlot index={1} /><InputOTPSlot index={2} /><InputOTPSlot index={3} /></InputOTPGroup>
                               </InputOTP>
-                              <Button type="button" onClick={handleVerifyOtp} disabled={isVerifyingOtp || !otp} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">
+                              <Button type="button" onClick={() => void handleVerifyOtp()} disabled={isVerifyingOtp || !otp} className="h-11 w-full shrink-0 bg-primary hover:bg-primary/90 sm:w-auto">
                                 {isVerifyingOtp ? "Verifying..." : "Verify OTP"}
                               </Button>
                             </>

@@ -22,22 +22,6 @@ const allLocations = [
   "Kumbakonam",
 ];
 
-// Coordinates are only used to seed the detailed address lookup. The backend
-// still resolves the final pickup/drop location and calculates the fare.
-const locationCoordinates: Record<string, { latitude: number; longitude: number }> = {
-  Chennai: { latitude: 13.0827, longitude: 80.2707 },
-  Vellore: { latitude: 12.9165, longitude: 79.1325 },
-  Coimbatore: { latitude: 11.0168, longitude: 76.9558 },
-  Madurai: { latitude: 9.9252, longitude: 78.1198 },
-  Tiruchirappalli: { latitude: 10.7905, longitude: 78.7047 },
-  Salem: { latitude: 11.6643, longitude: 78.1460 },
-  Kumbakonam: { latitude: 10.9601, longitude: 79.3845 },
-  Tiruppur: { latitude: 11.1085, longitude: 77.3411 },
-  Kanchipuram: { latitude: 12.8342, longitude: 79.7036 },
-  Tiruvannamalai: { latitude: 12.2253, longitude: 79.0747 },
-  Ranipet: { latitude: 12.9249, longitude: 79.3333 },
-};
-
 const routeUnavailableMessage =
   "This route is not available for fare calculation right now. Please select another pickup or destination. If you need help, call support at +91 8608606474.";
 
@@ -77,8 +61,8 @@ export default function FareCalculator({
 
     try {
       const [fromMatches, toMatches] = await Promise.all([
-        searchAddressDetailed(from, { allowLocalFallback: false, ...locationCoordinates[from] }),
-        searchAddressDetailed(to, { allowLocalFallback: false, ...locationCoordinates[to] }),
+        searchAddressDetailed(from, { allowLocalFallback: false }),
+        searchAddressDetailed(to, { allowLocalFallback: false }),
       ]);
       const pickup = fromMatches.find((item) => typeof item.latitude === "number" && typeof item.longitude === "number");
       const drop = toMatches.find((item) => typeof item.latitude === "number" && typeof item.longitude === "number");
