@@ -451,6 +451,14 @@ export function DriversPage() {
         throw new Error(getApplyErrorMessage(response));
       }
 
+      window.dataLayer ??= [];
+      window.dataLayer.push({
+        event: "driver_form_success",
+        form_name: "driver_registration",
+        service_type: vehicleType.trim().toLowerCase().replace(/\s+/g, "_"),
+        city: city.trim().toLowerCase(),
+      });
+
       setSubmitted(true);
     } catch (error) {
       setSubmitError(error instanceof Error ? error.message : "Unable to submit application. Please try again.");

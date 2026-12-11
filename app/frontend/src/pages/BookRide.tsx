@@ -1969,6 +1969,15 @@ export default function BookRide() {
           subZoneId: 0,
         });
       }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "ride_form_success",
+        form_name: "book_ride",
+        trip_type: tripType,
+        ac_type: tripType === "acting-driver" || tripType === "parcel" ? null : acType,
+        zone: zone.trim().toLowerCase(),
+      });
+
       setSubmitted(true);
     } catch (error) {
       setBookingError(error instanceof Error ? error.message : "Unable to create booking request. Please try again.");
