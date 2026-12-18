@@ -1913,7 +1913,9 @@ function VelloreAttractionsSection() {
 
 function ChennaiServicesSection() {
   const [showAll, setShowAll] = useState(false);
-  const visibleServices = showAll ? chennaiServices : chennaiServices.slice(0, 6);
+  // Parcel service is retained in the source but intentionally hidden from city cards.
+  const availableServices = chennaiServices.filter((service) => service.title !== "Parcel Delivery");
+  const visibleServices = showAll ? availableServices : availableServices.slice(0, 6);
 
   return (
     <section>
@@ -1937,7 +1939,7 @@ function ChennaiServicesSection() {
           </Link>
         ))}
       </div>
-      {chennaiServices.length > 6 && (
+      {availableServices.length > 6 && (
         <div className="mt-6 flex justify-center">
           <Button
             type="button"
@@ -2723,14 +2725,13 @@ export function KumbakonamPage() {
         <section className="mt-0 lg:-mt-24">
           <FareCalculator defaultFrom="Kumbakonam" showBookNowButton />
         </section>
-        {/* Explore Our Services is temporarily hidden on the Kumbakonam page. */}
-        {false && <section className="mt-12">
+        <section className="mt-12">
           <h2 className="mt-2 font-heading text-2xl font-bold text-[#1E2A6E] md:text-3xl">Explore Our Services</h2>
           <p className="mt-3 text-sm leading-6 text-muted-foreground md:text-base">
             A simpler way to plan everyday travel around Kumbakonam.
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {(showAllServices ? kumbakonamServices : kumbakonamServices.slice(0, 6)).map((service) => (
+            {(showAllServices ? kumbakonamServices : kumbakonamServices.slice(0, 6)).filter((service) => service.title !== "Parcel Delivery").map((service) => (
               <Link key={service.title} to={service.href} className="group block h-full">
                 <div className="relative flex h-full flex-col overflow-visible rounded-2xl border border-[#E2E8F3] bg-[#F8FAFF] p-5 pr-20 shadow-sm transition-all hover:border-[#1E2A6E] hover:shadow-md">
                   <div className="pointer-events-none absolute right-4 top-4 flex h-14 w-16 items-center justify-center rounded-xl border border-white/70 bg-white shadow-sm transition-all duration-300 group-hover:-right-3 group-hover:-top-3 group-hover:scale-105">
@@ -2752,7 +2753,7 @@ export function KumbakonamPage() {
               {showAllServices ? "Show Less" : "See More"}
             </Button>
           </div>
-        </section>}
+        </section>
         <section className="mt-12">
           <h2 className="font-heading text-2xl font-bold text-[#1E2A6E] md:text-3xl">
             Popular Routes from Kumbakonam
@@ -3178,8 +3179,9 @@ export function CityPage({
   const usesExpandedCityHero = isChennai || isVellore || isCoimbatore || isSalem || isTiruppur || isTrichy;
   const cityBannerImage = cityBannerMap[city.slug];
   const heroBackgroundImage = cityBannerImage ?? "/assets/rootcabs-banner-home.png";
-  const availableSalemServices = salemServices.filter((service) => service.slug !== "bike-taxi" && service.slug !== "parcel-delivery");
-  const availableTrichyServices = trichyServices.filter((service) => service.slug !== "bike-taxi" && service.slug !== "parcel-delivery");
+  // Parcel service is retained in the source but intentionally hidden from city cards.
+  const availableSalemServices = salemServices.filter((service) => service.slug !== "parcel-delivery");
+  const availableTrichyServices = trichyServices.filter((service) => service.slug !== "parcel-delivery");
   const visibleSalemServices = showAllSalemServices ? availableSalemServices : availableSalemServices.slice(0, 6);
   const visibleTrichyServices = showAllTrichyServices ? availableTrichyServices : availableTrichyServices.slice(0, 6);
 
@@ -3987,7 +3989,7 @@ function VelloreRoutesSection() {
 
 function VelloreServicesSection() {
   const [showAll, setShowAll] = useState(false);
-  const hiddenServiceTitles = new Set(["Auto", "Bike Taxi", "Parcel Delivery"]);
+  const hiddenServiceTitles = new Set(["Bike Taxi", "Parcel Delivery"]);
   const availableServices = velloreServices.filter((service) => !hiddenServiceTitles.has(service.title));
   const visibleServices = showAll ? availableServices : availableServices.slice(0, 6);
 
