@@ -27,7 +27,7 @@ export const policyDocuments = {
     "eyebrow": "A unit of Texve Innovations Private Limited",
     "effective": "Effective 1 August 2026",
     "jurisdiction": "Jurisdiction: Tamil Nadu, India",
-    "contact": "privacy@rootcabs.com",
+    "contact": "support@rootcabs.com",
     "footer_contact": "support@rootcabs.com",
     "nav": [
       {
@@ -86,7 +86,7 @@ export const policyDocuments = {
       {
         "id": "marketing-communications",
         "title": "8. Marketing Communications",
-        "content": "<p>With your consent, Root Cabs may send promotional offers, referral campaigns and satisfaction surveys via SMS, e-mail, WhatsApp or push notification. You may opt out at any time through in-app settings, the unsubscribe link, or by writing to privacy@rootcabs.com. Opting out does not affect transactional messages (e.g., OTPs, booking confirmations).</p>"
+        "content": "<p>With your consent, Root Cabs may send promotional offers, referral campaigns and satisfaction surveys via SMS, e-mail, WhatsApp or push notification. You may opt out at any time through in-app settings, the unsubscribe link, or by writing to support@rootcabs.com. Opting out does not affect transactional messages (e.g., OTPs, booking confirmations).</p>"
       },
       {
         "id": "automated-decision-making",
@@ -106,12 +106,12 @@ export const policyDocuments = {
       {
         "id": "data-security",
         "title": "12. Data Security",
-        "content": "<p>Root Cabs implements reasonable security practices under Section 43A of the IT Act, 2000 and SPDI Rules, including OTP-based authentication, encryption in transit, role-based access controls, secure cloud infrastructure, continuous monitoring, firewalls and periodic security assessments. No method of transmission is completely secure - report suspected unauthorised access to security@rootcabs.com immediately.</p>"
+        "content": "<p>Root Cabs implements reasonable security practices under Section 43A of the IT Act, 2000 and SPDI Rules, including OTP-based authentication, encryption in transit, role-based access controls, secure cloud infrastructure, continuous monitoring, firewalls and periodic security assessments. No method of transmission is completely secure - report suspected unauthorised access to support@rootcabs.com immediately.</p>"
       },
       {
         "id": "your-rights-as-a-data-principal",
         "title": "13. Your Rights as a Data Principal",
-        "content": "<p>Subject to the DPDP Act and applicable exemptions, you have the right to:</p><ul><li>obtain a summary of the Personal Data being processed and the processing activities undertaken;</li><li>request correction, completion or updating of your Personal Data;</li><li>request erasure of Personal Data no longer necessary for its collected purpose, subject to legal retention requirements;</li><li>withdraw consent at any time, with prospective effect;</li><li>nominate another individual to exercise these rights on your behalf in the event of death or incapacity;</li><li>grievance redressal, as set out in Section 15.</li></ul><p>Requests may be submitted to privacy@rootcabs.com and will be addressed within DPDP Act timelines. Root Cabs may request reasonable proof of identity before acting on a request.</p>"
+        "content": "<p>Subject to the DPDP Act and applicable exemptions, you have the right to:</p><ul><li>obtain a summary of the Personal Data being processed and the processing activities undertaken;</li><li>request correction, completion or updating of your Personal Data;</li><li>request erasure of Personal Data no longer necessary for its collected purpose, subject to legal retention requirements;</li><li>withdraw consent at any time, with prospective effect;</li><li>nominate another individual to exercise these rights on your behalf in the event of death or incapacity;</li><li>grievance redressal, as set out in Section 15.</li></ul><p>Requests may be submitted to support@rootcabs.com and will be addressed within DPDP Act timelines. Root Cabs may request reasonable proof of identity before acting on a request.</p>"
       },
       {
         "id": "children-s-data",
@@ -121,7 +121,7 @@ export const policyDocuments = {
       {
         "id": "grievance-redressal-and-data-protection-contact",
         "title": "15. Grievance Redressal and Data Protection Contact",
-        "content": "<p>In accordance with the DPDP Act and IT Rules, 2021, Root Cabs designates the following contact point:</p><div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Role</th><th>Details</th></tr></thead><tbody><tr><td>Grievance / Data Protection Officer</td><td>To be designated (name and contact to be published on the Platform prior to go-live)</td></tr><tr><td>E-mail</td><td>grievance@rootcabs.com</td></tr><tr><td>Registered Office</td><td>Root Cabs, a unit of Texve Innovations Private Limited, No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu</td></tr><tr><td>Support helpline</td><td>+91 860 860 2829</td></tr><tr><td>Response timeline</td><td>Acknowledgement within 7 business days; resolution within 30 business days, or as prescribed under the DPDP Rules</td></tr></tbody></table></div><p>If unsatisfied, you may escalate to the Data Protection Board of India, once operational.</p>"
+        "content": "<p>In accordance with the DPDP Act and IT Rules, 2021, Root Cabs designates the following contact point:</p><div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Role</th><th>Details</th></tr></thead><tbody><tr><td>Grievance / Data Protection Officer</td><td>To be designated (name and contact to be published on the Platform prior to go-live)</td></tr><tr><td>E-mail</td><td>support@rootcabs.com</td></tr><tr><td>Registered Office</td><td>Root Cabs, a unit of Texve Innovations Private Limited, No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu</td></tr><tr><td>Support helpline</td><td>+91 860 860 2829</td></tr><tr><td>Response timeline</td><td>Acknowledgement within 7 business days; resolution within 30 business days, or as prescribed under the DPDP Rules</td></tr></tbody></table></div><p>If unsatisfied, you may escalate to the Data Protection Board of India, once operational.</p>"
       },
       {
         "id": "third-party-links-and-services",
@@ -136,7 +136,7 @@ export const policyDocuments = {
       {
         "id": "contact-us",
         "title": "18. Contact Us",
-        "content": "<p>For any questions about this Privacy Policy, write to privacy@rootcabs.com or contact Root Cabs Support at +91 860 860 2829.</p>"
+        "content": "<p>For any questions about this Privacy Policy, write to support@rootcabs.com or contact Root Cabs Support at +91 860 860 2829.</p>"
       }
     ],
     "footer": "Root Cabs - a unit of Texve Innovations Private Limited | No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu | support@rootcabs.com"
@@ -256,7 +256,7 @@ export const policyDocuments = {
       {
         "id": "grievance-redressal",
         "title": "18. Grievance Redressal",
-        "content": "<p>In accordance with the Consumer Protection (E-Commerce) Rules, 2020 and the IT (Intermediary Guidelines) Rules, 2021, Root Cabs designates a Grievance Officer to address Customer and Driver Partner complaints.</p><div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Level</th><th>Contact</th><th>Response Timeline</th></tr></thead><tbody><tr><td>Level 1 - Customer Support</td><td>support@rootcabs.com / +91 860 860 2829</td><td>Acknowledgement within 24-48 hours</td></tr><tr><td>Level 2 - Grievance Officer</td><td>grievance@rootcabs.com</td><td>Resolution within 30 days, or as prescribed under applicable law</td></tr></tbody></table></div><p>Users may also approach the consumer disputes redressal forum having jurisdiction, or the National Consumer Helpline, without prejudice to the dispute-resolution mechanism in Section 20.</p>"
+        "content": "<p>In accordance with the Consumer Protection (E-Commerce) Rules, 2020 and the IT (Intermediary Guidelines) Rules, 2021, Root Cabs designates a Grievance Officer to address Customer and Driver Partner complaints.</p><div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Level</th><th>Contact</th><th>Response Timeline</th></tr></thead><tbody><tr><td>Level 1 - Customer Support</td><td>support@rootcabs.com / +91 860 860 2829</td><td>Acknowledgement within 24-48 hours</td></tr><tr><td>Level 2 - Grievance Officer</td><td>support@rootcabs.com</td><td>Resolution within 30 days, or as prescribed under applicable law</td></tr></tbody></table></div><p>Users may also approach the consumer disputes redressal forum having jurisdiction, or the National Consumer Helpline, without prejudice to the dispute-resolution mechanism in Section 20.</p>"
       },
       {
         "id": "termination",
@@ -288,8 +288,8 @@ export const policyDocuments = {
     "eyebrow": "A unit of Texve Innovations Private Limited",
     "effective": "Effective 1 August 2026",
     "jurisdiction": "Jurisdiction: Tamil Nadu, India",
-    "contact": "wallet@rootcabs.com",
-    "footer_contact": "wallet@rootcabs.com",
+    "contact": "support@rootcabs.com",
+    "footer_contact": "support@rootcabs.com",
     "nav": [
       {
         "label": "Privacy Policy",
@@ -346,7 +346,7 @@ export const policyDocuments = {
       {
         "id": "security-and-unauthorised-transactions",
         "title": "8. Security and Unauthorised Transactions",
-        "content": "<ul><li>Users are responsible for keeping their login credentials, device PIN and OTPs confidential and must not share them with any person, including a Driver Partner or Root Cabs staff.</li><li>Root Cabs will never ask for your OTP, password or full card details over a call, SMS or e-mail; any such request should be treated as fraudulent and reported immediately to security@rootcabs.com.</li><li>Where a User promptly reports (within 72 hours) a lost device or suspected unauthorised access, Root Cabs will make reasonable efforts to freeze the Wallet pending investigation; the User remains liable for transactions occurring before such report to the extent attributable to their own negligence, consistent with applicable RBI customer-liability norms.</li><li>Root Cabs will investigate suspected fraud and may restrict or suspend the Wallet during investigation, notifying the User of the outcome.</li></ul>"
+        "content": "<ul><li>Users are responsible for keeping their login credentials, device PIN and OTPs confidential and must not share them with any person, including a Driver Partner or Root Cabs staff.</li><li>Root Cabs will never ask for your OTP, password or full card details over a call, SMS or e-mail; any such request should be treated as fraudulent and reported immediately to support@rootcabs.com.</li><li>Where a User promptly reports (within 72 hours) a lost device or suspected unauthorised access, Root Cabs will make reasonable efforts to freeze the Wallet pending investigation; the User remains liable for transactions occurring before such report to the extent attributable to their own negligence, consistent with applicable RBI customer-liability norms.</li><li>Root Cabs will investigate suspected fraud and may restrict or suspend the Wallet during investigation, notifying the User of the outcome.</li></ul>"
       },
       {
         "id": "driver-partner-trip-earnings-and-settlement",
@@ -381,7 +381,7 @@ export const policyDocuments = {
       {
         "id": "grievance-redressal-for-wallet-and-payment-issues",
         "title": "15. Grievance Redressal for Wallet and Payment Issues",
-        "content": "<div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Channel</th><th>Contact</th><th>Response Timeline</th></tr></thead><tbody><tr><td>Wallet/payment support</td><td>wallet@rootcabs.com / +91 860 860 2829</td><td>Acknowledgement within 24-48 hours</td></tr><tr><td>Escalation / Grievance Officer</td><td>grievance@rootcabs.com</td><td>Resolution within 30 days</td></tr></tbody></table></div>"
+        "content": "<div class=\"rc-policy-table-wrap\"><table class=\"rc-policy-table\"><thead><tr><th>Channel</th><th>Contact</th><th>Response Timeline</th></tr></thead><tbody><tr><td>Wallet/payment support</td><td>support@rootcabs.com / +91 860 860 2829</td><td>Acknowledgement within 24-48 hours</td></tr><tr><td>Escalation / Grievance Officer</td><td>support@rootcabs.com</td><td>Resolution within 30 days</td></tr></tbody></table></div>"
       },
       {
         "id": "amendments",
@@ -396,10 +396,10 @@ export const policyDocuments = {
       {
         "id": "contact",
         "title": "18. Contact",
-        "content": "<p>Root Cabs, a unit of Texve Innovations Private Limited, No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu</p><p>Wallet Support: wallet@rootcabs.com | +91 860 860 2829</p>"
+        "content": "<p>Root Cabs, a unit of Texve Innovations Private Limited, No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu</p><p>Wallet Support: support@rootcabs.com | +91 860 860 2829</p>"
       }
     ],
-    "footer": "Root Cabs - a unit of Texve Innovations Private Limited | No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu | wallet@rootcabs.com"
+    "footer": "Root Cabs - a unit of Texve Innovations Private Limited | No. 42, 1st Floor, VIT Main Road, Tharapadavedu, Katpadi, Vellore - 632007, Tamil Nadu | support@rootcabs.com"
   }
 } as Record<string, PolicyDocument>;
 

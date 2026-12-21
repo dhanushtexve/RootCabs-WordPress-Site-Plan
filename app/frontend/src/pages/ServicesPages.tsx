@@ -1182,6 +1182,7 @@ export function ServicesHub() {
 // INDIVIDUAL SERVICE PAGE
 // ============================================================
 export function ServicePage() {
+  const showLegacyDownloadPanels = false;
   const { serviceSlug } = useParams();
   const service = services.find((s) => s.slug === serviceSlug);
 
@@ -2653,7 +2654,7 @@ export function ServicePage() {
               </section>
             )}
 
-            {false && (isParcelDeliveryService || isAutoService || isActingDriverService) && (
+            {showLegacyDownloadPanels && (isParcelDeliveryService || isAutoService || isActingDriverService) && (
               <div className="relative isolate mx-auto w-full max-w-[1280px] overflow-hidden rounded-[24px] bg-gradient-to-r from-[#102A72] via-[#0D2463] to-[#071A4D] px-5 py-7 text-white shadow-xl md:px-8 md:py-8 lg:min-h-[300px] lg:px-10 lg:py-8">
                 <img
                   src="/assets/home-download-car-bg.webp"
@@ -2870,7 +2871,7 @@ export function ServicePage() {
               </section>
             )}
 
-            {false && (isParcelDeliveryService || isAutoService || isActingDriverService) && (
+            {showLegacyDownloadPanels && (isParcelDeliveryService || isAutoService || isActingDriverService) && (
               <div className="relative isolate mx-auto w-full max-w-[1280px] overflow-hidden rounded-[24px] bg-gradient-to-r from-[#102A72] via-[#0D2463] to-[#071A4D] px-5 py-7 text-white shadow-xl md:px-8 md:py-8 lg:min-h-[300px] lg:px-10 lg:py-8">
                 <img
                   src="/assets/home-download-car-bg.webp"
@@ -3144,7 +3145,7 @@ export function ServicePage() {
               </div>
             )}
 
-            {false && isOutstationTaxiService && (
+            {showLegacyDownloadPanels && isOutstationTaxiService && (
               <div className="mx-auto w-full max-w-[1024px] relative isolate overflow-hidden rounded-2xl bg-gradient-to-br from-[#3045a8] via-[#273588] to-[#1f2b73] px-5 py-5 text-white shadow-xl md:px-8 md:py-6 lg:px-10">
                 <img
                   src="/assets/home-download-car-bg.webp"
@@ -3236,7 +3237,7 @@ export function ServicePage() {
               </div>
             )}
 
-            {false && isParcelDeliveryService && (
+            {showLegacyDownloadPanels && isParcelDeliveryService && (
               <div className="mx-auto w-full max-w-[1024px] relative isolate overflow-hidden rounded-2xl bg-gradient-to-br from-[#3045a8] via-[#273588] to-[#1f2b73] px-5 py-5 text-white shadow-xl md:px-8 md:py-6 lg:px-10">
                 <img
                   src="/assets/home-download-car-bg.webp"
@@ -3329,7 +3330,7 @@ export function ServicePage() {
               </div>
             )}
 
-            {false && isAutoService && (
+            {showLegacyDownloadPanels && isAutoService && (
               <div className="mx-auto w-full max-w-[1024px] relative isolate overflow-hidden rounded-2xl bg-gradient-to-br from-[#3045a8] via-[#273588] to-[#1f2b73] px-5 py-5 text-white shadow-xl md:px-8 md:py-6 lg:px-10">
                 <img
                   src="/assets/home-download-car-bg.webp"
@@ -3422,7 +3423,7 @@ export function ServicePage() {
               </div>
             )}
 
-            {false && isActingDriverService && (
+            {showLegacyDownloadPanels && isActingDriverService && (
               <div className="mx-auto w-full max-w-[1024px] relative isolate overflow-hidden rounded-2xl bg-gradient-to-br from-[#3045a8] via-[#273588] to-[#1f2b73] px-5 py-5 text-white shadow-xl md:px-8 md:py-6 lg:px-10">
                 <img
                   src="/assets/home-download-car-bg.webp"

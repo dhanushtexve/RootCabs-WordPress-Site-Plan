@@ -32,7 +32,7 @@ This report analyzes **rootcabs.com** and **redtaxi.co.in** — two Tamil Nadu-b
 | **Fleet Size** | 10,000+ verified vehicles |
 | **Services** | One-Way Trip, Outstation, Hourly Rental, Airport Taxi, Corporate Travel, Round Trip, Bulk Booking |
 | **Unique Offerings** | Pink Taxi (women drivers for women), Urbania luxury van, Traveller (14-seater) |
-| **Contact** | 0422 4567890, info@redtaxi.co.in |
+| **Contact** | 0422 4567890, support@rootcabs.com |
 | **Payment** | REDWALLET, PAYTM, Cash |
 
 ---
